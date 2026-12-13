@@ -1,43 +1,72 @@
-# Ali Sinaee - Senior Flutter Expert &nbsp;&nbsp; [![Download Resume](https://img.shields.io/badge/Download_Resume-PDF-red?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/alisinaee/alisinaee/raw/main/AliSinaee.pdf)
+# Ali Sinaee — Senior Flutter Developer · AI-Agent Engineering &nbsp;&nbsp; [![Download Resume](https://img.shields.io/badge/Download_Resume-PDF-red?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white)](https://github.com/alisinaee/alisinaee/raw/main/AliSinaee.pdf)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?text=Ali%20Sinaee&animation=fadeIn&type=waving&color=gradient&height=80&locale=en"/>
 </p>
 
-<h1 align="center">Senior Flutter Expert & Mobile App Developer</h1>
+<h1 align="center">I build production Flutter apps, and the AI-agent tooling that ships them faster</h1>
 
 <p align="center">
-  <a href="https://instagram.com/alisinaee" target="_blank">
-    <img height="50" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+  <b>Open to remote freelance &amp; contract projects</b> · Flutter MVPs · AI features · Fintech-grade apps · AI-agent setup for teams
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/alisinaee" target="_blank">
     <img height="50" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/alisinaee" target="_blank">
-    <img height="50" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="mailto:alisinaiasl@gmail.com" target="_blank">
+    <img height="50" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://instagram.com/alisinaee" target="_blank">
+    <img height="50" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
 
 ## About Me
 
-- **Full Name:** Ali Sinaee
-- **Date of Birth:** January 27, 1996
-- **Location:** Tehran, Iran
-- **Languages:** Persian (Native), English (Fluent)
-- **Education:** Bachelor of Computer Engineering - Bu-Ali Sina University
-- **University:** Bu-Ali Sina
-- **Marital Status:** Single
-- **Military Service:** Completed / Discharged
-- **Phone:** +989162363723
-- **Email:** alisinaiasl@gmail.com
-- **LinkedIn:** [www.linkedin.com/in/alisinaee](https://www.linkedin.com/in/alisinaee)
-- **GitHub:** [www.github.com/alisinaee](https://github.com/alisinaee)
+I'm a senior Flutter developer. I've shipped a national digital banking app (ToBank), a school super-app with 100K+ downloads and an AI interior-design app that I built on my own. Most of my daily engineering now runs through AI coding agents (Claude Code, Codex, Gemini, Cursor), and I build the tooling that makes them reliable on real codebases: MCP servers, agent skills, validators and evals.
 
-## Contact
+- **Location:** Tehran, Iran · working remotely
+- **Languages:** Persian (native), English (fluent)
+- **Education:** B.Sc. Computer Engineering (Artificial Intelligence), Bu-Ali Sina University
+- **Email:** [alisinaiasl@gmail.com](mailto:alisinaiasl@gmail.com)
+- **LinkedIn:** [linkedin.com/in/alisinaee](https://www.linkedin.com/in/alisinaee)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alisinaee)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alisinaee)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alisinaiasl@gmail.com)
+## How I Can Help
+
+- **MVPs from scratch:** iOS, Android and Web from one Flutter codebase, all the way through App Store and Google Play review
+- **AI features in your app:** image generation, LLM-powered features, in-app purchases and subscriptions
+- **AI-agent setup for your team:** MCP servers, agent rules and skills, validators and evals, so agents can work safely on your codebase
+- **Flutter rescue and refactor:** Clean Architecture, BLoC, automated tests, CI/CD with Fastlane
+- **Bluetooth / IoT companion apps:** BLE, real-time tracking, firmware updates
+
+## AI Engineering
+
+### App Studio: an AI-agent workflow for a server-driven banking app (ToBank, Jul 2026 – present)
+
+The next version of the ToBank app is built as server-driven UI: each screen is a JSON flow (STAC) that a Flutter runtime renders, so screens can change without an app-store release. I build the screens and the agent system around them:
+
+- **200+ server-driven screens** written and maintained (580+ commits since July 2026)
+- **12 agent skills** plus two **subagents**: one writes a page, a read-only one reviews it
+- **MCP servers** for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine
+- **Validators and hooks** that lint every flow and stop risky steps (uploads, runtime changes, pushes) until a human approves them
+- **An eval harness** of 30 tasks with graders, to measure agent quality when rules or models change
+- **One shared rule file** used by Claude Code, Codex, Gemini CLI, Cursor and Grok
+
+*The source is private (company project).*
+
+### Open-Source AI & Developer Tools
+
+| Project | What it does |
+|---|---|
+| [Codex Account Manager](https://github.com/alisinaee/Codex-Account-Manager) | Desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications, auto-switch (macOS, Windows, Linux) |
+| [Helm](https://github.com/alisinaee/helm) | Live dashboard and job tracker for projects built with Claude Code. People use the GUI; AI agents use the same data through a `--json` CLI |
+| [Windows Manager](https://github.com/alisinaee/windows-manager) | macOS menu bar app that saves and restores window layouts, with a `wm` CLI for scripts and AI agents (Swift) |
+| [Lightning](https://github.com/alisinaee/Lightning) | Download manager that combines Wi-Fi, Ethernet, tethering and VPN to fetch one file over every network at once |
+
+### AI in Shipped Products
+
+- **[Home Palette: AI Decor & Design](https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814):** sole Flutter developer. AI room redesign from a photo, subscriptions, App Store and Google Play releases
 
 ## Technical Skills
 
@@ -126,11 +155,14 @@
 ![TestFlight](https://img.shields.io/badge/TestFlight-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)
 ![Firebase App Distribution](https://img.shields.io/badge/Firebase_App_Distribution-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-**AI & Modern Development:**
-![OpenAI GPT](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![CodiumAI](https://img.shields.io/badge/CodiumAI-000000?style=for-the-badge&logo=codium&logoColor=white)
+**AI Agents & Tooling:**
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-1F2937?style=for-the-badge)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills_%26_Evals-1F2937?style=for-the-badge)
 
 ## Architecture & Design Principles
 
@@ -183,21 +215,13 @@
 - **Signing & Provisioning:** Code signing, certificates, and provisioning profiles
 - **App Store Optimization:** App Store Connect management and optimization
 
-## AI & Modern Development Tools
+## How I Work With AI Agents
 
-### AI-Powered Development
-- **Cursor AI** - AI-powered code editor for enhanced productivity
-- **Vibe Coding** - AI-assisted development workflows
-- **AI Agents** - Intelligent automation and code generation
-- **GitHub Copilot** - AI pair programming assistant
-- **ChatGPT Integration** - AI-powered problem solving and code review
-
-### Development Workflow
-- **AI-Assisted Debugging** - Intelligent error detection and resolution
-- **Code Generation** - AI-powered boilerplate and component creation
-- **Smart Refactoring** - AI-guided code optimization and restructuring
-- **Automated Testing** - AI-generated test cases and scenarios
-- **Documentation Generation** - AI-powered code documentation
+- **Agents plan, a human decides:** the main agent plans and reviews; heavy work goes to subagents; commits, pushes and uploads wait for my approval
+- **Knowledge over prompts:** project rules, runtime facts and API contracts live in versioned docs and MCP servers that every agent reads
+- **Verify, don't trust:** every agent change runs through validators, tests and review before it counts as done
+- **Measure it:** eval tasks with graders show whether a new rule or model actually helps
+- **Cost-aware:** routing simple work to cheaper models and keeping context small
 
 ## Professional Experience
 
@@ -259,6 +283,10 @@ ToBank is the official digital banking solution of Gardeshgari Bank, designed to
 - Collaborated closely with backend/DevOps to strengthen anti-fraud features and ensure regulatory compliance
 - Built and maintained automated unit, integration, and widget tests with special focus on financial logic and security
 - Conducted regular code reviews and system audits for compliance and security best practices
+
+**App Studio, the next ToBank app (Jul 2026 – present):**
+- Building the next ToBank app as server-driven UI: 200+ screens defined as JSON flows (STAC) and rendered by a Flutter runtime
+- Designed the AI-agent workflow used to build and review those screens: agent skills, author and reviewer subagents, MCP servers, validators, approval hooks and evals (see [AI Engineering](#ai-engineering))
 
 **Architecture & Tools:**
 - **Architecture:** Clean Architecture, Modular Monorepo (Melos)
@@ -595,13 +623,6 @@ Attending My kargozar project, which is an application with more than 10,000 act
 - `swagger_parser`, `dart_jsonwebtoken`, `background_service`
 - `flutter_fgbg`, `flutterwebapp_reload_detector`
 
-### AI & Modern Development
-- **Cursor AI** - AI-powered code editor and intelligent assistance
-- **GitHub Copilot** - AI pair programming and code completion
-- **AI Agents** - Intelligent automation and workflow optimization
-- **Vibe Coding** - AI-assisted development methodologies
-- **ChatGPT Integration** - AI-powered problem solving and code review
-
 ## Key Achievements
 
 ### AI & Interior Design
@@ -634,9 +655,9 @@ Attending My kargozar project, which is an application with more than 10,000 act
 - **BLE Integration:** Implemented Bluetooth Low Energy communication for device connectivity
 - **Security Monitoring:** Built comprehensive vehicle security and health monitoring systems
 
-### AI & Modern Development
-- **AI Integration:** Pioneered AI-powered development workflows with Cursor, GitHub Copilot, and modern AI tools
-- **Automated Testing:** Implemented comprehensive test coverage with AI-assisted test generation
+### AI-Agent Engineering
+- **App Studio:** Built the AI-agent workflow behind 200+ server-driven screens of the next ToBank app: skills, subagents, MCP servers, validators and evals
+- **Open-source agent tooling:** Codex Account Manager (13★), Helm and Windows Manager, all usable by people and by AI agents
 - **Modern Architecture:** Applied Clean Architecture, TDD, DDD principles across all projects
 
 ### Cultural & Religious Applications
@@ -645,14 +666,10 @@ Attending My kargozar project, which is an application with more than 10,000 act
 
 ## Current Focus
 
-- **AI-Powered Applications:** Building AI-driven mobile apps (Home Palette: AI Decor & Design)
-- **Financial Technology:** Continuing work on ToBank digital banking platform
-- **Security Enhancement:** Implementing advanced security measures for financial applications
-- **AI Integration:** Exploring AI/ML integration in mobile applications
-- **Cross-Platform Development:** Expanding expertise in Flutter web and desktop development
-- **AI-Powered Development:** Leveraging Cursor AI and AI agents for enhanced productivity
-- **Vibe Coding:** Implementing AI-assisted development workflows and intelligent automation
-- **Modern Tooling:** Adopting cutting-edge AI development tools and practices
+- **Server-driven UI + AI agents:** App Studio, the next ToBank app
+- **AI-powered apps:** Home Palette: AI Decor & Design
+- **Open-source agent tooling:** Codex Account Manager, Helm, Windows Manager
+- **Freelance:** open to remote Flutter and AI projects. [Email me](mailto:alisinaiasl@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/alisinaee)
 
 ---
 

@@ -1,0 +1,308 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Ali Sinaee",
+    "label": "Senior Flutter Developer & AI-Agent Engineer",
+    "email": "alisinaiasl@gmail.com",
+    "url": "https://github.com/alisinaee",
+    "summary": "Senior Flutter developer with 6+ years of shipping production apps for iOS, Android and the web. Currently builds ToBank SDUI, the server-driven next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari), which has 1.1M+ installs on Cafe Bazaar alone. Runs most engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and builds the tooling that keeps them reliable: MCP servers, agent skills, subagents, validators and evals. Open to remote freelance and contract projects.",
+    "location": {
+      "city": "Tehran",
+      "countryCode": "IR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "alisinaee",
+        "url": "https://www.linkedin.com/in/alisinaee"
+      },
+      {
+        "network": "GitHub",
+        "username": "alisinaee",
+        "url": "https://github.com/alisinaee"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "IPAAM Fintech (Gardesh Pay) - ToBank SDUI",
+      "position": "Senior Flutter Developer",
+      "location": "Tehran, Iran",
+      "startDate": "2026-07",
+      "summary": "ToBank SDUI: the next ToBank app, built as server-driven UI with an AI-agent workflow. ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari). Every screen is a JSON flow (STAC) rendered by a Flutter runtime. Company project; the source is private.",
+      "highlights": [
+        "200+ server-driven screens written and maintained as JSON flows (STAC); 580+ commits since July 2026",
+        "12 agent skills and 2 subagents: one writes a page, a read-only one reviews it",
+        "MCP servers for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine",
+        "Validators and hooks that lint every flow and hold risky steps for human approval",
+        "Eval harness of 30 graded tasks; one shared rule file for Claude Code, Codex, Gemini CLI, Cursor and Grok"
+      ]
+    },
+    {
+      "name": "IPAAM Fintech (Gardesh Pay) - ToBank",
+      "position": "Senior Flutter Developer",
+      "location": "Tehran, Iran",
+      "url": "https://tobank.ir/",
+      "startDate": "2024-10",
+      "summary": "ToBank (Android, iOS, Web) is the neobank of Tourism Bank (Bank Gardeshgari): account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. 1.1M+ installs on Cafe Bazaar.",
+      "highlights": [
+        "Led Flutter development of financial and security-critical modules: wallet, Shetab transfers and bill payment",
+        "Built authentication and device security: OTP, biometric login, session and device binding, encrypted storage",
+        "Worked with backend and DevOps on anti-fraud checks, end-to-end validation of high-value transactions and regulatory compliance",
+        "Automated unit, widget and integration tests for financial and security flows",
+        "Shipped multi-platform releases to Google Play, iOS channels and the major Iranian app stores"
+      ]
+    },
+    {
+      "name": "IDA Company - Home Palette: AI Decor & Design",
+      "position": "Senior Flutter Developer (Freelance)",
+      "location": "Remote",
+      "url": "https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814",
+      "startDate": "2024-10",
+      "summary": "AI interior-design app: users photograph a room and get realistic AI redesigns.",
+      "highlights": [
+        "Sole Flutter developer: designed and built the whole app for iOS and Android from scratch",
+        "AI room redesign with image processing and third-party AI generation services",
+        "In-app purchases and subscriptions on both platforms",
+        "App Store and Google Play submission, review and ongoing releases"
+      ]
+    },
+    {
+      "name": "Dusk VPN",
+      "position": "Senior Flutter Expert & PM",
+      "location": "Tehran, Iran",
+      "url": "https://github.com/dusk-net/dusk",
+      "startDate": "2024-06",
+      "endDate": "2024-10",
+      "summary": "Cross-platform VPN client built on the Sing-box and Xray cores.",
+      "highlights": [
+        "One Flutter app for Windows, macOS, Linux, Android and iOS",
+        "Protocols: TUIC, Hysteria, Reality, Trojan and SSH; Go proxy core, Django backend, Docker",
+        "Ran the project as PM; releases via Fastlane to App Store, Play Store, Microsoft Store, Flathub and GitHub"
+      ]
+    },
+    {
+      "name": "Dolphin Spadana - Dolphin Tracker",
+      "position": "Senior Flutter Expert",
+      "location": "Tehran, Iran",
+      "url": "https://2lphin.com",
+      "startDate": "2024-04",
+      "endDate": "2024-06",
+      "summary": "Companion app for the Dolphin DC100 fleet GPS tracker.",
+      "highlights": [
+        "Bluetooth Low Energy scanning, connection and live sensor details",
+        "Device settings and firmware updates over the internet",
+        "Real-time fleet tracking, route history and security alerts"
+      ]
+    },
+    {
+      "name": "Rastak Company (Hamkelasi System) - Hamkelasi Smart Super App",
+      "position": "Senior Flutter Expert",
+      "location": "Isfahan, Iran",
+      "url": "https://hamkelasi.co/",
+      "startDate": "2021-06",
+      "endDate": "2024-06",
+      "summary": "School-management super-app for students, parents, teachers and staff.",
+      "highlights": [
+        "260K+ installs on Cafe Bazaar, plus 100K+ on Google Play while it was listed there; also on the App Store and as a PWA",
+        "Role-based access, notifications and real-time messaging over WebSocket / STOMP",
+        "Offline class register, audio recording and playback, multiple app flavors"
+      ]
+    },
+    {
+      "name": "Aban VPN",
+      "position": "Senior Flutter Expert",
+      "location": "Vilnius, Lithuania",
+      "url": "https://abanvpn.com/iran/",
+      "startDate": "2021-03",
+      "endDate": "2021-09",
+      "summary": "Global VPN app (V2Ray, Shadowsocks, Trojan) with no sign-up and a strict no-logging policy.",
+      "highlights": [
+        "200K+ downloads on the App Store and 1K+ on Google Play",
+        "Smart server selection on Wi-Fi, 5G, LTE and every mobile carrier"
+      ]
+    },
+    {
+      "name": "Raimun - Tanin Vahy",
+      "position": "Senior Flutter Developer",
+      "location": "Isfahan, Iran",
+      "url": "https://cafebazaar.ir/app/com.taninevahy.android",
+      "startDate": "2021-03",
+      "endDate": "2021-06",
+      "summary": "Dramatized audio translation of the Holy Quran with verse-by-verse Persian translation, search, sharing and an audio player.",
+      "highlights": [
+        "100K+ installs on Cafe Bazaar"
+      ]
+    },
+    {
+      "name": "Entekhab Industrial Group - EPS Man",
+      "position": "Senior Flutter Developer",
+      "location": "Isfahan, Iran",
+      "url": "https://epsman-dd8b8.web.app/",
+      "startDate": "2020-12",
+      "endDate": "2021-03",
+      "summary": "Human-resources management app built with Flutter for Windows, Android, macOS, Linux and the web."
+    },
+    {
+      "name": "Radar GPS - Radar Tracker",
+      "position": "Senior Flutter Expert",
+      "location": "Mashhad, Iran",
+      "url": "https://radargps.org/",
+      "startDate": "2020-06",
+      "endDate": "2021-02",
+      "summary": "Vehicle tracker app: live location, remote engine cut-off and door lock, statistics, reports and alerts.",
+      "highlights": [
+        "15K+ installs on Cafe Bazaar and 1K+ on Sibapp"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Bu-Ali Sina University",
+      "area": "Computer Engineering (Artificial Intelligence)",
+      "studyType": "B.Sc.",
+      "startDate": "2015",
+      "endDate": "2020"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Mobile",
+      "level": "Expert",
+      "keywords": [
+        "Flutter",
+        "Dart",
+        "iOS",
+        "Android",
+        "Flutter Web"
+      ]
+    },
+    {
+      "name": "AI agents and LLMs",
+      "keywords": [
+        "Claude Code",
+        "OpenAI Codex",
+        "Gemini CLI",
+        "Cursor",
+        "GitHub Copilot",
+        "MCP servers",
+        "Agent skills",
+        "Subagents",
+        "Validators and hooks",
+        "Eval harnesses",
+        "Prompt engineering"
+      ]
+    },
+    {
+      "name": "Architecture",
+      "keywords": [
+        "Server-driven UI (STAC)",
+        "Clean Architecture",
+        "Melos monorepo",
+        "BLoC",
+        "MVVM",
+        "SOLID",
+        "TDD",
+        "DDD"
+      ]
+    },
+    {
+      "name": "State management",
+      "keywords": [
+        "BLoC / Cubit",
+        "GetX",
+        "Provider",
+        "Riverpod"
+      ]
+    },
+    {
+      "name": "Tools and CI/CD",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Fastlane",
+        "Codemagic",
+        "Firebase",
+        "Sentry",
+        "Xcode",
+        "Android Studio",
+        "Figma",
+        "Jira"
+      ]
+    },
+    {
+      "name": "Other languages",
+      "level": "Working",
+      "keywords": [
+        "Swift",
+        "Kotlin",
+        "Java",
+        "Python",
+        "Django",
+        "PHP",
+        "Laravel",
+        "Vue.js",
+        "SQL",
+        "C / C++",
+        "C#",
+        "Go"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Persian",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Codex Account Manager",
+      "url": "https://github.com/alisinaee/Codex-Account-Manager",
+      "description": "Desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications and auto-switch.",
+      "keywords": [
+        "Electron",
+        "Python",
+        "OpenAI Codex"
+      ]
+    },
+    {
+      "name": "Helm",
+      "url": "https://github.com/alisinaee/helm",
+      "description": "Live dashboard and job tracker for projects built with Claude Code, with a --json CLI for AI agents.",
+      "keywords": [
+        "Python",
+        "Claude Code",
+        "AI agents"
+      ]
+    },
+    {
+      "name": "Lightning",
+      "url": "https://github.com/alisinaee/Lightning",
+      "description": "Download manager that combines Wi-Fi, Ethernet, tethering and VPN to fetch one file over every network at once.",
+      "keywords": [
+        "Electron",
+        "React",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "Windows Manager",
+      "url": "https://github.com/alisinaee/windows-manager",
+      "description": "macOS menu bar app that saves and restores window layouts, with a wm CLI for scripts and AI agents.",
+      "keywords": [
+        "Swift",
+        "macOS"
+      ]
+    }
+  ],
+  "meta": {
+    "lastModified": "2026-12-14",
+    "canonical": "https://github.com/alisinaee/alisinaee/blob/main/resume.json"
+  }
+}

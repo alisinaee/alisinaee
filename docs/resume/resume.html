@@ -2,415 +2,334 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Ali Sinaee — Resume</title>
+<title>Ali Sinaee — Senior Flutter Developer &amp; AI-Agent Engineer — Resume</title>
+<meta name="author" content="Ali Sinaee">
+<meta name="description" content="Senior Flutter developer (6+ years). Currently builds ToBank SDUI, the server-driven next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari). AI-agent engineering: MCP servers, agent skills, subagents, evals.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ali Sinaee",
+  "jobTitle": "Senior Flutter Developer",
+  "worksFor": {"@type": "Organization", "name": "IPAAM Fintech"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Tehran", "addressCountry": "IR"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Bu-Ali Sina University"},
+  "knowsAbout": ["Flutter", "Dart", "Server-driven UI", "AI agents", "Model Context Protocol", "Claude Code", "OpenAI Codex", "Clean Architecture", "BLoC", "Mobile banking"],
+  "sameAs": ["https://www.linkedin.com/in/alisinaee", "https://github.com/alisinaee"]
+}
+</script>
 <style>
-  @page { size: A4; margin: 9mm 9mm 9mm 9mm; }
-  :root {
-    --ink: #141414;
-    --muted: #6a6a6a;
-    --line: #e2e2e2;
-    --soft: #f1f1f1;
-  }
+  @page { size: A4; margin: 9mm; }
+  :root { --ink: #141414; --muted: #666; --line: #e2e2e2; --soft: #f2f2f2; }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
   body {
     font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: 8.25pt;
-    line-height: 1.38;
-    color: var(--ink);
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
+    font-size: 8.4pt; line-height: 1.4; color: var(--ink);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   a { color: inherit; text-decoration: underline; text-decoration-color: #b5b5b5; text-underline-offset: 1.5px; }
-  p { margin: 0 0 1.6mm; }
-  ul { margin: 0 0 1.6mm; padding-left: 3.6mm; }
-  li { margin: 0 0 .5mm; break-inside: avoid; }
+  p { margin: 0 0 1.5mm; }
+  ul { margin: 0 0 1.5mm; padding-left: 3.6mm; }
+  li { margin: 0 0 .5mm; }
   b, strong { font-weight: 600; }
+  section { margin-top: 3.4mm; }
 
-  .card {
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 3.6mm 4mm;
-    background: #fff;
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 3.6mm 4.2mm; background: #fff; }
+  h2 {
+    font-size: 10.5pt; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+    margin: 0 0 2.4mm; padding-bottom: 1.2mm; border-bottom: 1px solid var(--line);
+    break-after: avoid;
   }
+  h3 { font-size: 8.6pt; font-weight: 600; margin: 2mm 0 1mm; break-after: avoid; }
 
   /* Header */
-  .header { display: grid; grid-template-columns: 1fr 60mm; gap: 4mm; }
+  .header { display: grid; grid-template-columns: 1fr 62mm; gap: 4mm; }
   .id { display: flex; align-items: center; gap: 5mm; }
-  .id img { width: 27mm; height: 27mm; border-radius: 12px; object-fit: cover; }
+  .id img { width: 26mm; height: 26mm; border-radius: 12px; object-fit: cover; }
   .name { font-size: 25pt; font-weight: 400; letter-spacing: .12em; line-height: 1.1; }
-  .role { font-size: 10.6pt; letter-spacing: .05em; margin-top: 1.4mm; white-space: nowrap; }
-  .open { margin-top: 2mm; font-size: 8pt; color: var(--muted); letter-spacing: .02em; }
-  .contact { display: flex; flex-direction: column; justify-content: center; gap: 1.6mm; }
-  .contact div {
-    display: flex; align-items: center; gap: 2.6mm;
-    background: linear-gradient(90deg, var(--soft), #fff 95%);
-    border-radius: 6px; padding: 1mm 2mm;
-  }
+  .role { font-size: 10.6pt; letter-spacing: .04em; margin-top: 1.4mm; white-space: nowrap; }
+  .open { margin-top: 2mm; font-size: 8.2pt; color: var(--muted); }
+  .contact { display: flex; flex-direction: column; justify-content: center; gap: 1.5mm; }
+  .contact div { display: flex; align-items: center; gap: 2.6mm; background: linear-gradient(90deg, var(--soft), #fff 95%); border-radius: 6px; padding: 1mm 2mm; }
   .contact svg { width: 3.6mm; height: 3.6mm; flex: none; fill: #555; }
   .contact a { text-decoration: none; }
 
-  /* Body layout */
-  .layout { display: grid; grid-template-columns: 58mm 1fr; gap: 4mm; margin-top: 4mm; align-items: start; }
-  .side, .main { display: flex; flex-direction: column; gap: 3.4mm; }
-  .side .card { break-inside: avoid; }
+  .facts { color: #333; margin-top: 1mm; }
+  .facts b { color: var(--ink); }
+  .help { columns: 1; }
 
-  h2 {
-    font-size: 10.5pt; font-weight: 500; text-align: center; margin: 0 0 2.6mm;
-    padding: 1.3mm 0; border-radius: 8px;
-    background: linear-gradient(90deg, #fff, #ececec 50%, #fff);
-    break-after: avoid;
-  }
-  h3 { font-size: 8.4pt; font-weight: 600; margin: 2.2mm 0 1.2mm; break-after: avoid; }
-  .side h3 { color: var(--muted); font-weight: 500; margin-top: 2mm; }
-
-  .kv { display: grid; grid-template-columns: auto 1fr; gap: .8mm 2mm; }
-  .kv dt { color: var(--muted); }
-  .kv dd { margin: 0; text-align: right; }
-
-  .chips { display: flex; flex-wrap: wrap; gap: 1.1mm; }
-  .chips span { background: var(--soft); border-radius: 5px; padding: .5mm 1.7mm; font-size: 7.5pt; }
-  .chips.strong span { background: #e4e4e4; font-weight: 500; }
-
-  .help li { margin-bottom: .9mm; }
-
-  code { font-family: Menlo, Monaco, monospace; font-size: 7.3pt; }
-
-  /* Full-width sections */
-  .experience, .skills { margin-top: 4mm; }
-  .oss-card { margin-top: 0; }
-  .oss-card { break-before: page; break-inside: avoid; }
-  .oss4 { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4mm 6mm; }
-  .oss-name { font-weight: 600; margin-bottom: .4mm; }
-  .skills { break-inside: avoid; }
-  .cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5mm; }
-  .cols3 h3 { margin-top: 0; color: var(--muted); font-weight: 500; }
-  .cols3 > div > h3 ~ h3 { margin-top: 2.4mm; }
+  /* Current focus */
+  .focus { border: 1.6px solid var(--ink); border-radius: 14px; padding: 4mm 4.4mm; background: linear-gradient(180deg, #f4f4f4, #fff 38%); break-inside: avoid; }
+  .focus .label { border: 0; font-size: 7.6pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #fff; background: var(--ink); display: inline-block; border-radius: 5px; padding: .5mm 2mm; margin-bottom: 2mm; }
+  .focus-head { display: flex; align-items: center; gap: 3.6mm; margin-bottom: 2mm; }
+  .focus-head .logos { display: flex; gap: 2mm; flex: none; }
+  .focus-head .logos img { width: 13mm; height: 13mm; border-radius: 3mm; border: 1px solid var(--line); object-fit: cover; }
+  .focus-title { font-size: 12.4pt; font-weight: 700; line-height: 1.25; }
+  .focus-meta { color: #333; margin-top: .6mm; }
+  .metrics { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 2mm; margin: 2.2mm 0 2.4mm; }
+  .metrics div { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1.6mm 2mm; }
+  .metrics b { font-size: 12pt; font-weight: 700; display: block; line-height: 1.1; }
+  .note { color: var(--muted); font-style: italic; }
 
   /* Jobs */
-  .job {
-    display: grid; grid-template-columns: 46mm 1fr; gap: 4.5mm;
-    padding: 2.2mm 0; border-top: 1px solid #efefef;
-    break-inside: avoid;
-  }
-  .job:first-of-type { border-top: 0; padding-top: 0; }
-  .job-head {
-    background: linear-gradient(180deg, #efefef, #fafafa);
-    border-radius: 9px; padding: 2mm 2.6mm; align-self: start;
-  }
-  .job-title { font-size: 9pt; font-weight: 600; line-height: 1.3; }
-  .job-meta { color: #444; margin-top: .8mm; }
-  .date { color: var(--muted); margin-top: .8mm; font-variant-numeric: tabular-nums; }
+  .job { display: grid; grid-template-columns: 11mm 1fr; gap: 3.4mm; padding: 2.4mm 0; border-top: 1px solid #ececec; break-inside: avoid; }
+  .job:first-of-type { border-top: 0; padding-top: .4mm; }
+  .job .icon img { width: 11mm; height: 11mm; border-radius: 2.6mm; border: 1px solid var(--line); object-fit: cover; display: block; }
+  .job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .job-title { font-size: 9.4pt; font-weight: 600; }
+  .date { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .job-meta { color: #444; margin: .3mm 0 1.2mm; display: flex; align-items: center; gap: 1.4mm; flex-wrap: wrap; }
+  .job-meta img { width: 3.8mm; height: 3.8mm; border-radius: 1mm; object-fit: cover; }
   .job-body > :last-child { margin-bottom: 0; }
-  .stack { color: #333; margin-top: 1mm; }
+  .stack, .links { color: #333; margin-top: .6mm; }
   .stack b, .links b { color: var(--ink); }
-  .links { margin-top: .8mm; color: #333; }
-  .sub { border-left: 2px solid #d6d6d6; padding-left: 2.6mm; margin: 2mm 0 1.6mm; }
-  .sub h3 { margin-top: 0; }
-  .oss { display: grid; grid-template-columns: 30mm 1fr; gap: 1mm 3mm; }
-  .oss dt { font-weight: 600; }
-  .oss dd { margin: 0; }
-  .note { color: var(--muted); font-style: italic; }
+
+  .oss li { margin-bottom: 1mm; }
+  .skills p { margin-bottom: 1.2mm; }
+  .skills p { display: grid; grid-template-columns: 33mm 1fr; gap: 2mm; }
+  code { font-family: Menlo, Monaco, monospace; font-size: 7.4pt; }
+
+  /* Plain version for applicant-tracking systems: ?ats=1 */
+  .ats img, .ats svg { display: none !important; }
+  .ats .focus .label { color: var(--ink); background: none; padding: 0 0 1.2mm; border-bottom: 1px solid var(--line); display: block; letter-spacing: .04em; font-size: 10.5pt; }
+  .ats .card, .ats .focus, .ats .metrics div { border: 0; padding: 0; background: none; }
+  .ats .header { display: block; }
+  .ats .contact div { background: none; padding: 0; }
+  .ats .metrics { display: block; }
+  .ats .metrics div { display: inline; }
+  .ats .metrics div::after { content: " · "; }
+  .ats .metrics b { display: inline; font-size: inherit; }
+  .ats .job { display: block; }
+  .ats .skills p { display: block; }
+  .ats h2 { text-transform: none; }
 </style>
+<script>if (/[?&]ats=1/.test(location.search)) document.documentElement.classList.add('ats');</script>
 </head>
 <body>
 
 <header class="header">
   <div class="card id">
-    <img src="photo.jpg" alt="Ali Sinaee">
+    <img src="photo.jpg" alt="Photo of Ali Sinaee">
     <div>
-      <div class="name">ALI SINAEE</div>
+      <h1 class="name" style="margin:0;font-size:25pt;font-weight:400">ALI SINAEE</h1>
       <div class="role">Senior Flutter Developer · AI-Agent Engineering</div>
       <div class="open">Open to remote freelance &amp; contract projects</div>
     </div>
   </div>
   <div class="card contact">
-    <div><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L20 7H4l8 5.2zM4 9v8h16V9l-8 5.2L4 9z"/></svg><a href="mailto:alisinaiasl@gmail.com">alisinaiasl@gmail.com</a></div>
-    <div><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm2.5 7.5V18h2.6v-7.5H6.5zM7.8 6.2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM10.6 10.5V18h2.6v-4c0-1.1.4-1.8 1.4-1.8s1.3.8 1.3 1.9V18h2.6v-4.6c0-2.3-1.2-3.1-2.8-3.1-1.2 0-2 .6-2.5 1.3v-1.1h-2.6z"/></svg><a href="https://www.linkedin.com/in/alisinaee">linkedin.com/in/alisinaee</a></div>
-    <div><svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><a href="https://github.com/alisinaee">github.com/alisinaee</a></div>
-    <div><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg>Tehran, Iran · Remote</div>
+    <div><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L20 7H4l8 5.2zM4 9v8h16V9l-8 5.2L4 9z"/></svg>Email: <a href="mailto:alisinaiasl@gmail.com">alisinaiasl@gmail.com</a></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm2.5 7.5V18h2.6v-7.5H6.5zM7.8 6.2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM10.6 10.5V18h2.6v-4c0-1.1.4-1.8 1.4-1.8s1.3.8 1.3 1.9V18h2.6v-4.6c0-2.3-1.2-3.1-2.8-3.1-1.2 0-2 .6-2.5 1.3v-1.1h-2.6z"/></svg>LinkedIn: <a href="https://www.linkedin.com/in/alisinaee">linkedin.com/in/alisinaee</a></div>
+    <div><svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub: <a href="https://github.com/alisinaee">github.com/alisinaee</a></div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg>Location: Tehran, Iran · Remote</div>
   </div>
 </header>
 
-<div class="layout">
+<section class="card">
+  <h2>Summary</h2>
+  <p>Senior Flutter developer with 6+ years of shipping production apps for iOS, Android and the web. I currently build <b>ToBank SDUI</b>, the server-driven next version of <b>ToBank</b>, the neobank of <b>Tourism Bank (Bank Gardeshgari)</b>, which has 1.1M+ installs on Café Bazaar alone. Earlier I built a school super-app with 260K+ installs and, on my own, an AI interior-design app on the App Store.</p>
+  <p>I run most of my engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and build the tooling that keeps them reliable on real codebases: MCP servers, agent skills, subagents, validators and evals.</p>
+  <h3>How I can help</h3>
+  <ul class="help">
+    <li><b>MVPs from scratch:</b> iOS, Android and Web from one Flutter codebase, through App Store and Google Play review</li>
+    <li><b>AI features in your app:</b> image generation, LLM-powered features, in-app purchases and subscriptions</li>
+    <li><b>AI-agent setup for your team:</b> MCP servers, agent rules and skills, validators and evals, so agents work safely on your codebase</li>
+    <li><b>Server-driven UI, rescue and refactor:</b> SDUI, Clean Architecture, BLoC, automated tests, CI/CD with Fastlane</li>
+    <li><b>Bluetooth / IoT companion apps:</b> BLE, real-time tracking, firmware updates</li>
+  </ul>
+  <div class="facts"><b>Experience:</b> 6+ years with Flutter · <b>Languages:</b> Persian (native), English (fluent) · <b>Education:</b> B.Sc. Computer Engineering (Artificial Intelligence), Bu-Ali Sina University</div>
+</section>
 
-  <!-- ============ SIDEBAR ============ -->
-  <aside class="side">
+<section class="focus">
+  <h2 class="label">Current Focus</h2>
+  <div class="focus-head">
+    <div class="logos">
+      <img src="logos/app_tobank.png" alt="ToBank app icon">
+      <img src="logos/co_tourismbank.png" alt="Tourism Bank logo">
+    </div>
+    <div>
+      <div class="focus-title">ToBank SDUI: the next ToBank app, built as server-driven UI with an AI-agent workflow</div>
+      <div class="focus-meta">Senior Flutter Developer · IPAAM Fintech (Gardesh Pay), for ToBank, the neobank of Tourism Bank (Bank Gardeshgari) · Tehran · Jul 2026 – Present</div>
+    </div>
+  </div>
+  <p>ToBank is the neobank and virtual branch of Tourism Bank, one of Iran's private banks. In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so screens change without an app-store release. I build the screens and the AI-agent system that writes and reviews them.</p>
+  <div class="metrics">
+    <div><b>200+</b>server-driven screens</div>
+    <div><b>580+</b>commits since Jul 2026</div>
+    <div><b>12</b>agent skills, 2 subagents</div>
+    <div><b>30</b>graded eval tasks</div>
+  </div>
+  <ul>
+    <li><b>Server-driven UI:</b> 200+ screens written and maintained as JSON flows (STAC), rendered by a Flutter runtime</li>
+    <li><b>Agent skills and subagents:</b> 12 skills; one subagent writes a page, a read-only one reviews it</li>
+    <li><b>MCP servers</b> for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine</li>
+    <li><b>Validators and hooks</b> that lint every flow and hold risky steps (uploads, runtime changes, pushes) for human approval</li>
+    <li><b>Eval harness</b> of 30 graded tasks to measure agent quality when rules or models change; <b>one shared rule file</b> for Claude Code, Codex, Gemini CLI, Cursor and Grok</li>
+  </ul>
+  <p class="note" style="margin:0">Company project; the source is private.</p>
+</section>
 
-    <section class="card">
-      <h2>About Me</h2>
-      <dl class="kv">
-        <dt>Location</dt><dd>Tehran, Iran · Remote</dd>
-        <dt>Languages</dt><dd>Persian (native), English (fluent)</dd>
-        <dt>Experience</dt><dd>6+ years with Flutter</dd>
-      </dl>
-      <h3>Education</h3>
-      <div>B.Sc. Computer Engineering (Artificial Intelligence), Bu-Ali Sina University</div>
-    </section>
+<section class="card oss">
+  <h2>Open-Source Projects</h2>
+  <ul>
+    <li><b><a href="https://github.com/alisinaee/Codex-Account-Manager">Codex Account Manager</a></b>: desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications and auto-switch (macOS, Windows, Linux; Electron and Python)</li>
+    <li><b><a href="https://github.com/alisinaee/helm">Helm</a></b>: live dashboard and job tracker for projects built with Claude Code. People use the GUI; AI agents use the same data through a <code style="white-space:nowrap">--json</code> CLI (Python standard library only)</li>
+    <li><b><a href="https://github.com/alisinaee/Lightning">Lightning</a></b>: download manager that combines Wi-Fi, Ethernet, tethering and VPN to fetch one file over every network at once (Electron, React, TypeScript)</li>
+    <li><b><a href="https://github.com/alisinaee/windows-manager">Windows Manager</a></b>: macOS menu bar app that saves and restores window layouts, with a <code>wm</code> CLI for scripts and AI agents (Swift)</li>
+  </ul>
+</section>
 
-    <section class="card">
-      <h2>AI Agents &amp; Tooling</h2>
-      <div class="chips strong">
-        <span>Claude Code</span><span>OpenAI Codex</span><span>Gemini CLI</span><span>Cursor</span><span>GitHub Copilot</span>
-      </div>
-      <h3>What I build for them</h3>
-      <div class="chips">
-        <span>MCP servers</span><span>Agent skills</span><span>Subagents</span><span>Agent rules</span><span>Validators &amp; hooks</span><span>Eval harnesses</span><span>Prompt engineering</span><span>LLM features in apps</span>
-      </div>
-    </section>
+<section class="card experience">
+  <h2>Experience</h2>
 
-    <section class="card">
-      <h2>Languages &amp; Frameworks</h2>
-      <h3>Expert</h3>
-      <div class="chips strong"><span>Dart</span><span>Flutter</span></div>
-      <h3>Mid-level</h3>
-      <div class="chips"><span>Swift</span><span>Kotlin</span><span>Java</span><span>Python</span><span>Django</span><span>PHP</span><span>Laravel</span><span>Vue.js</span><span>SQL / MySQL</span><span>C / C++</span><span>C#</span></div>
-      <h3>Beginner</h3>
-      <div class="chips"><span>Go</span><span>Fiber</span><span>WPF</span><span>Qt</span></div>
-
-      <h3>State management</h3>
-      <div class="chips strong"><span>BLoC / Cubit</span><span>GetX</span><span>Provider</span></div>
-      <div class="chips" style="margin-top:1.1mm"><span>Riverpod</span></div>
-    </section>
-
-
-
-
-
-  </aside>
-
-  <!-- ============ MAIN ============ -->
-  <main class="main">
-
-    <section class="card">
-      <h2>Profile</h2>
-      <p>Senior Flutter developer with 6+ years of shipping production apps: a national digital banking app (ToBank), a school super-app with 100K+ downloads, and an AI interior-design app that I built on my own.</p>
-      <p>Most of my daily engineering now runs through AI coding agents (Claude Code, Codex, Gemini CLI, Cursor), and I build the tooling that makes them reliable on real codebases: MCP servers, agent skills, validators and evals.</p>
-      <h3>How I can help</h3>
-      <ul class="help">
-        <li><b>MVPs from scratch:</b> iOS, Android and Web from one Flutter codebase, through App Store and Google Play review</li>
-        <li><b>AI features in your app:</b> image generation, LLM-powered features, in-app purchases and subscriptions</li>
-        <li><b>AI-agent setup for your team:</b> MCP servers, agent rules and skills, validators and evals, so agents work safely on your codebase</li>
-        <li><b>Flutter rescue and refactor:</b> Clean Architecture, BLoC, automated tests, CI/CD with Fastlane</li>
-        <li><b>Bluetooth / IoT companion apps:</b> BLE, real-time tracking, firmware updates</li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>AI Engineering</h2>
-      <h3>App Studio: an AI-agent workflow for a server-driven banking app (ToBank, Jul 2026 – Present)</h3>
-      <p>The next ToBank app is server-driven: each screen is a JSON flow (STAC) that a Flutter runtime renders, so screens change without a store release. I build the screens and the agent system around them.</p>
+  <article class="job">
+    <div class="icon"><img src="logos/app_tobank.png" alt="ToBank app icon"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Developer · ToBank</div><div class="date">Oct 2024 – Present</div></div>
+      <div class="job-meta"><img src="logos/co_ipaam.png" alt="IPAAM Fintech logo">IPAAM Fintech (Gardesh Pay) · for Tourism Bank (Bank Gardeshgari) · Full-time · Tehran</div>
+      <p>ToBank (Android, iOS, Web) is the neobank of Tourism Bank: account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. <b>1.1M+ installs on Café Bazaar.</b></p>
       <ul>
-        <li><b>200+ server-driven screens</b> written and maintained (580+ commits since July 2026)</li>
-        <li><b>12 agent skills</b> and two <b>subagents</b>: one writes a page, a read-only one reviews it</li>
-        <li><b>MCP servers</b> for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine</li>
-        <li><b>Validators and hooks</b> that lint every flow and hold risky steps (uploads, runtime changes, pushes) for human approval</li>
-        <li><b>An eval harness</b> of 30 graded tasks to measure agent quality when rules or models change</li>
-        <li><b>One shared rule file</b> used by Claude Code, Codex, Gemini CLI, Cursor and Grok</li>
+        <li><b>Since Jul 2026: ToBank SDUI</b>, the server-driven next version of the app, and its AI-agent workflow (see Current Focus)</li>
+        <li>Led Flutter development of financial and security-critical modules: wallet, Shetab transfers and bill payment</li>
+        <li>Built authentication and device security: OTP, biometric login, session and device binding, encrypted storage</li>
+        <li>Worked with backend and DevOps on anti-fraud checks, end-to-end validation of high-value transactions and regulatory compliance</li>
+        <li>Automated unit, widget and integration tests for financial and security flows; regular code reviews and audits</li>
+        <li>Shipped multi-platform releases to Google Play, iOS channels and the major Iranian app stores (Café Bazaar, Myket)</li>
       </ul>
-      <p class="note">Company project; the source is private.</p>
-    </section>
-
-
-  </main>
-</div>
-
-  <section class="card oss-card">
-    <h2>Open-Source AI &amp; Developer Tools</h2>
-    <div class="oss4">
-      <div><div class="oss-name"><a href="https://github.com/alisinaee/Codex-Account-Manager">Codex Account Manager</a></div><div>Desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications and auto-switch (macOS, Windows, Linux)</div></div>
-      <div><div class="oss-name"><a href="https://github.com/alisinaee/helm">Helm</a></div><div>Live dashboard and job tracker for projects built with Claude Code. People use the GUI; AI agents use the same data through a <code>--json</code> CLI</div></div>
-      <div><div class="oss-name"><a href="https://github.com/alisinaee/windows-manager">Windows Manager</a></div><div>macOS menu bar app that saves and restores window layouts, with a <code>wm</code> CLI for scripts and AI agents (Swift)</div></div>
-      <div><div class="oss-name"><a href="https://github.com/alisinaee/Lightning">Lightning</a></div><div>Download manager that combines Wi-Fi, Ethernet, tethering and VPN to fetch one file over every network at once</div></div>
+      <div class="stack"><b>Stack:</b> Flutter, Dart, STAC (server-driven UI), BLoC, GetX, Clean Architecture, Melos monorepo, Dio, Firebase, Sentry, Fastlane, TDD, DDD, full RTL</div>
+      <div class="links"><b>Links:</b> <a href="https://tobank.ir/">tobank.ir</a> · <a href="https://cafebazaar.ir/app/com.gardeshpay.app">Café Bazaar</a> · <a href="https://myket.ir/app/com.gardeshpay.app">Myket</a></div>
     </div>
-  </section>
+  </article>
 
-    <section class="card experience">
-      <h2>Experience</h2>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Developer</div>
-          <div class="job-meta">IPAAM Fintech · ToBank, Tourism Bank of Iran (Gardeshgari Bank) · Tehran</div>
-          <div class="date">Oct 2024 – Present</div>
-        </div>
-        <div class="job-body">
-        <p>ToBank is the official digital banking app of Tourism Bank, used by millions on Android, iOS and Web: Shetab card transfers, bill payment, top-up, wallet, insurance and more.</p>
-        <ul>
-          <li>Led Flutter development of financial and security-critical modules: wallet, Shetab transfers and bill payment</li>
-          <li>Built authentication and device security: OTP, biometric login, session and device binding, encrypted storage</li>
-          <li>Worked with backend and DevOps on anti-fraud checks, E2E validation of high-value transactions and regulatory compliance</li>
-          <li>Automated unit, widget and integration tests for financial and security flows; regular code reviews and audits</li>
-          <li>Shipped multi-platform releases to Google Play, iOS channels and all major Iranian app stores</li>
-        </ul>
-        <div class="sub">
-          <h3>App Studio, the next ToBank app (Jul 2026 – Present)</h3>
-          <ul>
-            <li>Building it as server-driven UI: 200+ screens defined as JSON flows (STAC) and rendered by a Flutter runtime</li>
-            <li>Designed the AI-agent workflow that writes and reviews those screens (see AI Engineering)</li>
-          </ul>
-        </div>
-        <div class="stack"><b>Stack:</b> Flutter, Dart, BLoC, GetX, Clean Architecture, Melos monorepo, Dio, Firebase, Sentry, Fastlane, TDD, DDD, full RTL</div>
-        <div class="links"><b>Links:</b> <a href="https://tobank.ir/">tobank.ir</a> · <a href="https://play.google.com/store/apps/details?id=com.gardeshpay.app">Google Play</a> · <a href="https://cafebazaar.ir/app/com.gardeshpay.app">Café Bazaar</a> · <a href="https://myket.ir/app/com.gardeshpay.app">Myket</a></div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Developer (Freelance)</div>
-          <div class="job-meta">IDA Company · Home Palette: AI Decor &amp; Design · Remote</div>
-          <div class="date">Oct 2024 – Present</div>
-        </div>
-        <div class="job-body">
-        <p>AI interior-design app: users photograph a room and get realistic AI redesigns with new furniture, wall colors, flooring and decor styles.</p>
-        <ul>
-          <li>Sole Flutter developer: designed and built the whole app for iOS and Android from scratch</li>
-          <li>AI room redesign with image processing and third-party AI generation services</li>
-          <li>In-app purchases and subscription management on both platforms</li>
-          <li>App Store and Google Play submission, review and ongoing releases</li>
-        </ul>
-        <div class="stack"><b>Stack:</b> Flutter, BLoC, Clean Architecture, in-app purchases, crash reporting and analytics</div>
-        <div class="links"><b>Link:</b> <a href="https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814">App Store</a></div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Expert &amp; PM</div>
-          <div class="job-meta">Dusk VPN · Project · Tehran</div>
-          <div class="date">Jun 2024 – Oct 2024</div>
-        </div>
-        <div class="job-body">
-        <p>Cross-platform VPN client built on the Sing-box and Xray cores, for reaching restricted services with high performance and privacy.</p>
-        <ul>
-          <li>One Flutter app for Windows, macOS, Linux, Android and iOS, with VPN, proxy and system-proxy modes</li>
-          <li>Protocols: TUIC, Hysteria, Reality, Trojan and SSH; Go proxy core, Django backend, Python and Bash automation, Docker</li>
-          <li>Ran the project as PM in Notion; releases via Fastlane to App Store, Play Store, Microsoft Store, Flathub and GitHub</li>
-        </ul>
-        <div class="stack"><b>Stack:</b> Flutter, BLoC, Clean Architecture, Go, Firebase, Google Cloud</div>
-        <div class="links"><b>Link:</b> <a href="https://github.com/dusk-net/dusk">github.com/dusk-net/dusk</a></div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Expert</div>
-          <div class="job-meta">Dolphin Company · Dolphin Tracker · Project · Tehran</div>
-          <div class="date">Apr 2024 – Jun 2024</div>
-        </div>
-        <div class="job-body">
-        <p>Companion app for the Dolphin DC100 fleet GPS tracker (2G and 4G).</p>
-        <ul>
-          <li>Scans for and connects to trackers over Bluetooth Low Energy and shows live sensor details</li>
-          <li>Applies device settings and updates firmware over the internet</li>
-          <li>Real-time fleet tracking, route history, and security alerts for ignition and shutdown</li>
-        </ul>
-        <div class="stack"><b>Stack:</b> Flutter, GetX, Clean Architecture, BLE · Android and iOS</div>
-        <div class="links"><b>Link:</b> <a href="https://2lphin.com">2lphin.com</a></div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Expert</div>
-          <div class="job-meta">Rastak Company · Hamkelasi Smart Super App · Full-time · Isfahan</div>
-          <div class="date">Jun 2021 – Jun 2024</div>
-        </div>
-        <div class="job-body">
-        <p>School-management super-app for students, parents, teachers and staff: online classes and exams, homework, report cards, discipline records, food and library booking, and free in-app messaging.</p>
-        <ul>
-          <li><b>100K+ downloads</b> on Google Play and 100K+ on Café Bazaar; also on the App Store and as a PWA</li>
-          <li>Role-based access for every user type, notifications, and real-time messaging over WebSocket / STOMP</li>
-          <li>Offline class register for teachers, audio recording and playback, multiple app flavors</li>
-        </ul>
-        <div class="stack"><b>Stack:</b> Flutter, GetX, Clean Architecture, REST, WebSocket, STOMP, Jira</div>
-        <div class="links"><b>Links:</b> <a href="https://hamkelasi.co/">hamkelasi.co</a> · <a href="https://play.google.com/store/apps/details?id=com.hamkelasisoftware.app">Google Play</a> · <a href="https://cafebazaar.ir/app/com.hamkelasisoftware.app">Café Bazaar</a></div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Expert</div>
-          <div class="job-meta">Aban VPN · Project · Vilnius, Lithuania</div>
-          <div class="date">Mar 2021 – Sep 2021</div>
-        </div>
-        <div class="job-body">
-        <p>Global VPN app with servers in America, Europe and Asia (V2Ray, Shadowsocks, Trojan), with no sign-up and a strict no-logging policy.</p>
-        <ul>
-          <li><b>200K+ downloads</b> on the App Store and 1K+ on Google Play</li>
-          <li>Smart server selection; works on Wi-Fi, 5G, LTE and every mobile carrier</li>
-        </ul>
-        <div class="stack"><b>Stack:</b> Flutter, Riverpod with hooks, Clean Architecture, Go, PHP</div>
-        <div class="links"><b>Links:</b> <a href="https://abanvpn.com/iran/">abanvpn.com</a> · <a href="https://play.google.com/store/apps/details?id=com.sail_tunnel.sail3">Google Play</a> · <a href="https://apps.apple.com/lt/app/aban-vpn/id1660467884">App Store</a></div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Developer</div>
-          <div class="job-meta">Raymoon Company · Tanin Vahy · Full-time · Isfahan</div>
-          <div class="date">Mar 2021 – Jun 2021</div>
-        </div>
-        <div class="job-body">
-        <p>The first dramatized audio translation of the Holy Quran, recorded with 160+ voice actors and named "Servant of the Quran" in 2023. The app shows each verse with its Persian translation, with search, sharing and an audio player. <b>20K+ downloads</b> on Café Bazaar.</p>
-        <div class="stack"><b>Stack:</b> Flutter, GetX, Clean Architecture, local storage, audio playback</div>
-        <div class="links"><b>Link:</b> <a href="https://cafebazaar.ir/app/com.taninevahy.android">Café Bazaar</a></div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Developer</div>
-          <div class="job-meta">Entekhab Industrial Group · EPS Man · Full-time · Isfahan</div>
-          <div class="date">Dec 2020 – Mar 2021</div>
-        </div>
-        <div class="job-body">
-        <p>Human-resources management app for a polystyrene company, built with Flutter for Windows, Android, macOS, Linux and the web.</p>
-        <div class="links"><b>Link:</b> <a href="https://epsman-dd8b8.web.app/">Web demo</a> (type “...” in the mobile number field and tap Login)</div>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-head">
-          <div class="job-title">Senior Flutter Expert</div>
-          <div class="job-meta">Radar GPS · Radar Tracker · Project · Mashhad</div>
-          <div class="date">Jun 2020 – Feb 2021</div>
-        </div>
-        <div class="job-body">
-        <p>Vehicle tracker app: live location, remote engine cut-off and door lock, vehicle statistics, reports and alerts. <b>5K+ downloads</b> on Café Bazaar and 1K+ on Sibapp.</p>
-        <div class="stack"><b>Stack:</b> Flutter, BLoC, Clean Architecture, Jira</div>
-        <div class="links"><b>Links:</b> <a href="https://radargps.org/">radargps.org</a> · <a href="https://cafebazaar.ir/app/org.radargps.cargps">Café Bazaar</a> · <a href="https://sibapp.com/applications/RadarCarGPS">Sibapp</a></div>
-        </div>
-      </article>
-    </section>
-
-  <section class="card skills">
-    <h2>Architecture, Tools &amp; Packages</h2>
-    <div class="cols3">
-      <div>
-      <h3>Architecture &amp; patterns</h3>
-      <div class="chips">
-        <span>Clean Architecture</span><span>Server-driven UI</span><span>Modular monorepo (Melos)</span><span>MVVM</span><span>BLoC</span><span>MVC</span><span>Layered</span><span>Hexagonal</span><span>Repository</span><span>Factory</span><span>Singleton</span><span>Observer</span><span>Builder</span>
-      </div>
-      <h3>Principles &amp; process</h3>
-      <div class="chips">
-        <span>SOLID</span><span>DRY</span><span>KISS</span><span>SoC</span><span>LoD</span><span>IoC</span><span>SLAP</span><span>TDD</span><span>DDD</span>
-      </div>
+  <article class="job">
+    <div class="icon"><img src="logos/app_homepalette.png" alt="Home Palette app icon"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Developer (Freelance) · Home Palette</div><div class="date">Oct 2024 – Present</div></div>
+      <div class="job-meta">IDA Company · Home Palette: AI Decor &amp; Design · Remote</div>
+      <p>AI interior-design app: users photograph a room and get realistic AI redesigns with new furniture, wall colors, flooring and decor styles.</p>
+      <ul>
+        <li><b>Sole Flutter developer:</b> designed and built the whole app for iOS and Android from scratch</li>
+        <li>AI room redesign with image processing and third-party AI generation services</li>
+        <li>In-app purchases and subscription management on both platforms</li>
+        <li>App Store and Google Play submission, review and ongoing releases</li>
+      </ul>
+      <div class="stack"><b>Stack:</b> Flutter, BLoC, Clean Architecture, in-app purchases, crash reporting and analytics</div>
+      <div class="links"><b>Link:</b> <a href="https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814">App Store</a></div>
     </div>
-      <div>
-      <h3>Tools</h3>
-      <div class="chips">
-        <span>Git</span><span>GitHub</span><span>GitLab</span><span>Bitbucket</span><span>Fastlane</span><span>Codemagic</span><span>Firebase</span><span>Sentry</span><span>Xcode</span><span>Android Studio</span><span>VS Code</span><span>IntelliJ IDEA</span><span>Postman</span><span>Swagger</span><span>Figma</span><span>Adobe XD</span><span>Jira</span><span>Notion</span><span>Trello</span><span>Slack</span>
-      </div>
+  </article>
+
+  <article class="job">
+    <div class="icon"><img src="logos/app_dusk.png" alt="Dusk VPN app icon"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Expert &amp; PM · Dusk VPN</div><div class="date">Jun 2024 – Oct 2024</div></div>
+      <div class="job-meta">Dusk VPN · Project · Tehran</div>
+      <p>Cross-platform VPN client built on the Sing-box and Xray cores, for reaching restricted services with high performance and privacy.</p>
+      <ul>
+        <li>One Flutter app for Windows, macOS, Linux, Android and iOS, with VPN, proxy and system-proxy modes</li>
+        <li>Protocols: TUIC, Hysteria, Reality, Trojan and SSH; Go proxy core, Django backend, Python and Bash automation, Docker</li>
+        <li>Ran the project as PM in Notion; releases via Fastlane to App Store, Play Store, Microsoft Store, Flathub and GitHub</li>
+      </ul>
+      <div class="stack"><b>Stack:</b> Flutter, BLoC, Clean Architecture, Go, Firebase, Google Cloud</div>
+      <div class="links"><b>Link:</b> <a href="https://github.com/dusk-net/dusk">github.com/dusk-net/dusk</a></div>
     </div>
-      <div>
-      <h3>Key packages</h3>
-      <div class="chips">
-        <span>flutter_bloc</span><span>riverpod</span><span>get_it</span><span>injectable</span><span>dio</span><span>retrofit</span><span>freezed</span><span>json_serializable</span><span>go_router</span><span>auto_route</span><span>hive</span><span>sqlite3</span><span>firebase</span><span>sentry_flutter</span><span>grpc</span><span>protobuf</span><span>rxdart</span><span>flutter_blue_plus</span><span>nordic_dfu</span><span>stomp / socket</span><span>just_audio</span><span>record</span><span>flutter_animate</span><span>lottie</span><span>local_notifications</span><span>background_fetch</span><span>in_app_review</span><span>STAC</span>
-      </div>
+  </article>
+
+  <article class="job">
+    <div class="icon"><img src="logos/co_dolphin.png" alt="Dolphin Spadana logo"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Expert · Dolphin Tracker</div><div class="date">Apr 2024 – Jun 2024</div></div>
+      <div class="job-meta">Dolphin Spadana · Project · Tehran</div>
+      <p>Companion app for the Dolphin DC100 fleet GPS tracker (2G and 4G).</p>
+      <ul>
+        <li>Scans for and connects to trackers over Bluetooth Low Energy and shows live sensor details</li>
+        <li>Applies device settings and updates firmware over the internet</li>
+        <li>Real-time fleet tracking, route history, and security alerts for ignition and shutdown</li>
+      </ul>
+      <div class="stack"><b>Stack:</b> Flutter, GetX, Clean Architecture, BLE · Android and iOS</div>
+      <div class="links"><b>Link:</b> <a href="https://2lphin.com">2lphin.com</a></div>
     </div>
+  </article>
+
+  <article class="job">
+    <div class="icon"><img src="logos/app_hamkelasi.png" alt="Hamkelasi app icon"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Expert · Hamkelasi Smart Super App</div><div class="date">Jun 2021 – Jun 2024</div></div>
+      <div class="job-meta">Rastak Company (Hamkelasi System) · Full-time · Isfahan</div>
+      <p>School-management super-app for students, parents, teachers and staff: online classes and exams, homework, report cards, discipline records, food and library booking, and in-app messaging.</p>
+      <ul>
+        <li><b>260K+ installs on Café Bazaar</b>, plus 100K+ on Google Play while it was listed there; also on the App Store and as a PWA</li>
+        <li>Role-based access for every user type, notifications, and real-time messaging over WebSocket / STOMP</li>
+        <li>Offline class register for teachers, audio recording and playback, multiple app flavors</li>
+      </ul>
+      <div class="stack"><b>Stack:</b> Flutter, GetX, Clean Architecture, REST, WebSocket, STOMP, Jira</div>
+      <div class="links"><b>Links:</b> <a href="https://hamkelasi.co/">hamkelasi.co</a> · <a href="https://cafebazaar.ir/app/com.hamkelasisoftware.app">Café Bazaar</a></div>
     </div>
-  </section>
+  </article>
+
+  <article class="job">
+    <div class="icon"><img src="logos/app_aban.png" alt="Aban VPN app icon"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Expert · Aban VPN</div><div class="date">Mar 2021 – Sep 2021</div></div>
+      <div class="job-meta">Aban VPN · Project · Vilnius, Lithuania</div>
+      <p>Global VPN app with servers in America, Europe and Asia (V2Ray, Shadowsocks, Trojan), with no sign-up and a strict no-logging policy.</p>
+      <ul>
+        <li><b>200K+ downloads</b> on the App Store and 1K+ on Google Play</li>
+        <li>Smart server selection; works on Wi-Fi, 5G, LTE and every mobile carrier</li>
+      </ul>
+      <div class="stack"><b>Stack:</b> Flutter, Riverpod with hooks, Clean Architecture, Go, PHP</div>
+      <div class="links"><b>Links:</b> <a href="https://abanvpn.com/iran/">abanvpn.com</a> · <a href="https://play.google.com/store/apps/details?id=com.sail_tunnel.sail3">Google Play</a></div>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="icon"><img src="logos/app_taninvahy.png" alt="Tanin Vahy app icon"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Developer · Tanin Vahy</div><div class="date">Mar 2021 – Jun 2021</div></div>
+      <div class="job-meta"><img src="logos/co_raimun.png" alt="Raimun logo">Raimun · Full-time · Isfahan</div>
+      <p>The first dramatized audio translation of the Holy Quran, recorded with 160+ voice actors and named "Servant of the Quran" in 2023. The app shows each verse with its Persian translation, with search, sharing and an audio player. <b>100K+ installs on Café Bazaar.</b></p>
+      <div class="stack"><b>Stack:</b> Flutter, GetX, Clean Architecture, local storage, audio playback</div>
+      <div class="links"><b>Link:</b> <a href="https://cafebazaar.ir/app/com.taninevahy.android">Café Bazaar</a></div>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="icon"><img src="logos/co_entekhab.png" alt="Entekhab logo"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Developer · EPS Man</div><div class="date">Dec 2020 – Mar 2021</div></div>
+      <div class="job-meta">Entekhab Industrial Group · Full-time · Isfahan</div>
+      <p>Human-resources management app for a polystyrene company, built with Flutter for Windows, Android, macOS, Linux and the web.</p>
+      <div class="links"><b>Link:</b> <a href="https://epsman-dd8b8.web.app/">Web demo</a> (type “...” in the mobile number field and tap Login)</div>
+    </div>
+  </article>
+
+  <article class="job">
+    <div class="icon"><img src="logos/app_radar.png" alt="Radar Tracker app icon"></div>
+    <div class="job-body">
+      <div class="job-top"><div class="job-title">Senior Flutter Expert · Radar Tracker</div><div class="date">Jun 2020 – Feb 2021</div></div>
+      <div class="job-meta">Radar GPS · Project · Mashhad</div>
+      <p>Vehicle tracker app: live location, remote engine cut-off and door lock, vehicle statistics, reports and alerts. <b>15K+ installs on Café Bazaar</b> and 1K+ on Sibapp.</p>
+      <div class="stack"><b>Stack:</b> Flutter, BLoC, Clean Architecture, Jira</div>
+      <div class="links"><b>Links:</b> <a href="https://radargps.org/">radargps.org</a> · <a href="https://cafebazaar.ir/app/org.radargps.cargps">Café Bazaar</a> · <a href="https://sibapp.com/applications/RadarCarGPS">Sibapp</a></div>
+    </div>
+  </article>
+</section>
+
+
+<section class="card skills">
+  <h2>Skills</h2>
+  <p><b>Mobile and languages</b> Flutter and Dart (expert) · Swift, Kotlin, Java, Python, Django, PHP, Laravel, Vue.js, SQL / MySQL, C / C++, C# (working) · Go (basic)</p>
+  <p><b>State management</b> BLoC / Cubit, GetX, Provider, Riverpod</p>
+  <p><b>AI agents and LLMs</b> Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot · MCP servers, agent skills, subagents, agent rules, validators and hooks, eval harnesses, prompt engineering, LLM features in apps</p>
+  <p><b>Architecture</b> Server-driven UI (STAC), Clean Architecture, modular monorepo (Melos), BLoC, MVVM, MVC, Repository, SOLID, TDD, DDD</p>
+  <p><b>Tools and CI/CD</b> Git, GitHub, GitLab, Bitbucket, Fastlane, Codemagic, Firebase, Sentry, Xcode, Android Studio, VS Code, Postman, Swagger, Figma, Jira, Notion</p>
+  <p><b>Key packages</b> flutter_bloc, riverpod, get_it, injectable, dio, retrofit, freezed, json_serializable, go_router, auto_route, hive, sqlite3, grpc, protobuf, rxdart, flutter_blue_plus, nordic_dfu, stomp, just_audio, record, lottie, in_app_purchase, STAC</p>
+</section>
+
+<section class="card">
+  <h2>Education and Languages</h2>
+  <p><b>B.Sc. Computer Engineering (Artificial Intelligence)</b>, Bu-Ali Sina University, Hamedan, Iran, 2015 – 2020</p>
+  <p style="margin:0"><b>Languages:</b> Persian (native), English (fluent)</p>
+</section>
 
 </body>
 </html>

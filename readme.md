@@ -22,9 +22,48 @@
   </a>
 </p>
 
+<p align="center">
+  Resume: <a href="https://github.com/alisinaee/alisinaee/raw/main/AliSinaee.pdf">PDF</a> · <a href="https://github.com/alisinaee/alisinaee/raw/main/AliSinaee-ATS.pdf">plain PDF for ATS</a> · <a href="resume.md">Markdown</a> · <a href="resume.json">JSON Resume</a>
+</p>
+
+## Current Focus: ToBank SDUI
+
+<p>
+  <img src="docs/resume/logos/app_tobank.png" width="64" height="64" alt="ToBank app icon">&nbsp;
+  <img src="docs/resume/logos/co_tourismbank.png" width="64" height="64" alt="Tourism Bank logo">
+</p>
+
+**ToBank SDUI is the next ToBank app, built as server-driven UI with an AI-agent workflow.** ToBank is the neobank and virtual branch of **Tourism Bank (Bank Gardeshgari)**, with **1.1M+ installs on Café Bazaar** alone. I work on it as a Senior Flutter Developer at **IPAAM Fintech (Gardesh Pay)**, Jul 2026 – present.
+
+In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so screens change without an app-store release. I build the screens and the AI-agent system that writes and reviews them.
+
+| **200+** | **580+** | **12 + 2** | **30** |
+|:---:|:---:|:---:|:---:|
+| server-driven screens | commits since Jul 2026 | agent skills + subagents | graded eval tasks |
+
+- **Server-driven UI:** 200+ screens written and maintained as JSON flows (STAC), rendered by a Flutter runtime
+- **Agent skills and subagents:** 12 skills; one subagent writes a page, a read-only one reviews it
+- **MCP servers** for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine
+- **Validators and hooks** that lint every flow and hold risky steps (uploads, runtime changes, pushes) for human approval
+- **Eval harness** of 30 graded tasks to measure agent quality when rules or models change; **one shared rule file** for Claude Code, Codex, Gemini CLI, Cursor and Grok
+
+*Company project; the source is private.*
+
+## Apps I've Built
+
+<table>
+  <tr><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.gardeshpay.app"><img src="docs/resume/logos/app_tobank.png" width="56" height="56" alt="ToBank icon"></a><br><sub><b>ToBank</b><br>1.1M+ installs</sub></td><td align="center" width="12%"><a href="https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814"><img src="docs/resume/logos/app_homepalette.png" width="56" height="56" alt="Home Palette icon"></a><br><sub><b>Home Palette</b><br>AI decor app</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.hamkelasisoftware.app"><img src="docs/resume/logos/app_hamkelasi.png" width="56" height="56" alt="Hamkelasi icon"></a><br><sub><b>Hamkelasi</b><br>260K+ installs</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.taninevahy.android"><img src="docs/resume/logos/app_taninvahy.png" width="56" height="56" alt="Tanin Vahy icon"></a><br><sub><b>Tanin Vahy</b><br>100K+ installs</sub></td><td align="center" width="12%"><a href="https://abanvpn.com/iran/"><img src="docs/resume/logos/app_aban.png" width="56" height="56" alt="Aban VPN icon"></a><br><sub><b>Aban VPN</b><br>200K+ downloads</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/org.radargps.cargps"><img src="docs/resume/logos/app_radar.png" width="56" height="56" alt="Radar Tracker icon"></a><br><sub><b>Radar Tracker</b><br>15K+ installs</sub></td><td align="center" width="12%"><a href="https://github.com/dusk-net/dusk"><img src="docs/resume/logos/app_dusk.png" width="56" height="56" alt="Dusk VPN icon"></a><br><sub><b>Dusk VPN</b><br>5 platforms</sub></td><td align="center" width="12%"><a href="https://2lphin.com"><img src="docs/resume/logos/co_dolphin.png" width="56" height="56" alt="Dolphin Tracker icon"></a><br><sub><b>Dolphin Tracker</b><br>BLE fleet tracker</sub></td></tr>
+</table>
+
+**Companies and clients:**
+
+<table>
+  <tr><td align="center" width="12%"><a href="https://www.linkedin.com/company/gardeshpay/"><img src="docs/resume/logos/co_ipaam.png" width="56" height="56" alt="IPAAM Fintech icon"></a><br><sub><b>IPAAM Fintech</b><br>Gardesh Pay</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/tourism-bank/"><img src="docs/resume/logos/co_tourismbank.png" width="56" height="56" alt="Tourism Bank icon"></a><br><sub><b>Tourism Bank</b><br>ToBank client</sub></td><td align="center" width="12%"><a href="https://hamkelasi.co/"><img src="docs/resume/logos/co_hamkelasi.png" width="56" height="56" alt="Hamkelasi System icon"></a><br><sub><b>Hamkelasi System</b><br>Rastak</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/71456727/"><img src="docs/resume/logos/co_dolphin.png" width="56" height="56" alt="Dolphin Spadana icon"></a><br><sub><b>Dolphin Spadana</b><br>IoT</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/68652130/"><img src="docs/resume/logos/co_raimun.png" width="56" height="56" alt="Raimun icon"></a><br><sub><b>Raimun</b><br>Tanin Vahy</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/10209752/"><img src="docs/resume/logos/co_entekhab.png" width="56" height="56" alt="Entekhab icon"></a><br><sub><b>Entekhab</b><br>EPS Man</sub></td></tr>
+</table>
+
 ## About Me
 
-I'm a senior Flutter developer. I've shipped a national digital banking app (ToBank), a school super-app with 100K+ downloads and an AI interior-design app that I built on my own. Most of my daily engineering now runs through AI coding agents (Claude Code, Codex, Gemini, Cursor), and I build the tooling that makes them reliable on real codebases: MCP servers, agent skills, validators and evals.
+I'm a senior Flutter developer. I've shipped ToBank, the neobank of Tourism Bank (Bank Gardeshgari) with 1.1M+ installs on Café Bazaar, a school super-app with 260K+ installs and an AI interior-design app that I built on my own. Right now I build ToBank SDUI, the server-driven next version of ToBank. Most of my daily engineering now runs through AI coding agents (Claude Code, Codex, Gemini, Cursor), and I build the tooling that makes them reliable on real codebases: MCP servers, agent skills, validators and evals.
 
 - **Location:** Tehran, Iran · working remotely
 - **Languages:** Persian (native), English (fluent)
@@ -42,18 +81,7 @@ I'm a senior Flutter developer. I've shipped a national digital banking app (ToB
 
 ## AI Engineering
 
-### App Studio: an AI-agent workflow for a server-driven banking app (ToBank, Jul 2026 – present)
-
-The next version of the ToBank app is built as server-driven UI: each screen is a JSON flow (STAC) that a Flutter runtime renders, so screens can change without an app-store release. I build the screens and the agent system around them:
-
-- **200+ server-driven screens** written and maintained (580+ commits since July 2026)
-- **12 agent skills** plus two **subagents**: one writes a page, a read-only one reviews it
-- **MCP servers** for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine
-- **Validators and hooks** that lint every flow and stop risky steps (uploads, runtime changes, pushes) until a human approves them
-- **An eval harness** of 30 tasks with graders, to measure agent quality when rules or models change
-- **One shared rule file** used by Claude Code, Codex, Gemini CLI, Cursor and Grok
-
-*The source is private (company project).*
+The AI-agent system behind ToBank SDUI is described in [Current Focus: ToBank SDUI](#current-focus-tobank-sdui).
 
 ### Open-Source AI & Developer Tools
 
@@ -268,12 +296,12 @@ Home Palette is an AI-powered interior design and home decoration application th
 ---
 
 ### Senior Flutter Developer - Oct 2024 - Present
-**ToBank (GardeshPay) - Gardeshgari Bank (Tourism Bank of Iran)** | Tehran, Iran
+**IPAAM Fintech (Gardesh Pay) · ToBank, the neobank of Tourism Bank (Bank Gardeshgari)** | Tehran, Iran
 
-**Project:** ToBank - Official digital banking solution serving millions of Iranian users
+**Project:** ToBank, the neobank and virtual branch of Tourism Bank (1.1M+ installs on Café Bazaar)
 
 **Project Summary:**
-ToBank is the official digital banking solution of Gardeshgari Bank, designed to deliver reliable, high-security financial services for millions of Iranians. The platform provides secure card-to-card transfers (Shetab network), bill payment, mobile top-up, internet packages, vehicle fines payment, charity donations, travel insurance, and advanced digital wallet features. With a focus on performance, security, and privacy, ToBank ensures compliance with banking standards and provides a seamless multi-platform experience on Android, iOS, and Web.
+ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari), launched in 2021 to deliver reliable, high-security financial services fully online. The platform provides secure card-to-card transfers (Shetab network), bill payment, mobile top-up, internet packages, vehicle fines payment, charity donations, travel insurance, and advanced digital wallet features. With a focus on performance, security, and privacy, ToBank ensures compliance with banking standards and provides a seamless multi-platform experience on Android, iOS, and Web.
 
 **My Role:**
 - **Flutter Expert Developer / Senior Flutter Developer**
@@ -284,9 +312,9 @@ ToBank is the official digital banking solution of Gardeshgari Bank, designed to
 - Built and maintained automated unit, integration, and widget tests with special focus on financial logic and security
 - Conducted regular code reviews and system audits for compliance and security best practices
 
-**App Studio, the next ToBank app (Jul 2026 – present):**
+**ToBank SDUI, the next ToBank app (Jul 2026 – present):**
 - Building the next ToBank app as server-driven UI: 200+ screens defined as JSON flows (STAC) and rendered by a Flutter runtime
-- Designed the AI-agent workflow used to build and review those screens: agent skills, author and reviewer subagents, MCP servers, validators, approval hooks and evals (see [AI Engineering](#ai-engineering))
+- Designed the AI-agent workflow used to build and review those screens: agent skills, author and reviewer subagents, MCP servers, validators, approval hooks and evals (see [Current Focus: ToBank SDUI](#current-focus-tobank-sdui))
 
 **Architecture & Tools:**
 - **Architecture:** Clean Architecture, Modular Monorepo (Melos)
@@ -306,7 +334,6 @@ ToBank is the official digital banking solution of Gardeshgari Bank, designed to
 - **Localization:** Full RTL (Persian) support, multi-theme UI/UX customization
 
 **App Distribution / Stores:**
-- [Google Play](https://play.google.com/store/apps/details?id=com.gardeshpay.app&hl=en)
 - [Café Bazaar](https://cafebazaar.ir/app/com.gardeshpay.app)
 - [Myket](https://myket.ir/app/com.gardeshpay.app)
 - [Sibirani](https://sibirani.com/apps/tobank/)
@@ -321,7 +348,7 @@ ToBank is the official digital banking solution of Gardeshgari Bank, designed to
 
 **Key Achievements:**
 - Boosted overall platform security by implementing encrypted storage, device/session binding, anti-fraud logic, and E2E validation for high-value transactions
-- Delivered comprehensive, regulatory-compliant financial services modules, now serving millions of Iranian users
+- Delivered comprehensive, regulatory-compliant financial services modules, now with 1.1M+ installs on Café Bazaar alone
 - Automated deep test coverage for all financial and security flows, drastically reducing incidents and regressions
 - Orchestrated seamless, timely multi-platform launches across all app stores
 
@@ -425,7 +452,7 @@ Hamkelasi Smart Super App is a comprehensive and integrated application for mana
 - **State Management:** GetX
 - **Source Control:** GitHub
 - **Project Management:** Jira
-- **Deployment:** Play Store (Over 100,000 downloads), Café Bazaar (Over 100,000 downloads), App Store
+- **Deployment:** Café Bazaar (260,000+ installs), Play Store (100,000+ downloads while it was listed), App Store
 - **Testing:** Unit test, Widget test
 - **Development Process:** TDD, DDD
 
@@ -440,7 +467,6 @@ Hamkelasi Smart Super App is a comprehensive and integrated application for mana
 **Related Links:**
 - [Company Website](https://hamkelasi.co/)
 - [Café Bazaar](https://cafebazaar.ir/app/com.hamkelasisoftware.app)
-- [Google Play](https://play.google.com/store/apps/details?id=com.hamkelasisoftware.app&pcampaignid=web_share)
 
 ### Senior Flutter Expert - Mar 2021 - Sep 2021
 **Aban VPN** | Vilnius, Lithuania
@@ -481,7 +507,6 @@ We have built a global VPN network including America, Europe, and Asia, and expa
 **Related Links:**
 - [Company Website](https://abanvpn.com/iran/)
 - [Google Play](https://play.google.com/store/apps/details?id=com.sail_tunnel.sail3&pcampaignid=web_share)
-- [App Store](https://apps.apple.com/lt/app/aban-vpn/id1660467884?platform=iphone)
 
 ### Senior Flutter Expert - Jun 2020 - Feb 2021
 **Radar GPS** | Mashhad, Iran
@@ -496,7 +521,7 @@ Radar Tracker displays the vehicle's location at any moment and allows you to tu
 - **State Management:** BLoC
 - **Source Control:** GitHub
 - **Project Management:** Jira
-- **Deployment:** Café Bazaar (Over 5,000 downloads), SibApp (Over 1,000 downloads)
+- **Deployment:** Café Bazaar (15,000+ installs), SibApp (Over 1,000 downloads)
 - **Testing:** Unit test, Widget test
 - **Development Process:** TDD, DDD
 
@@ -524,7 +549,7 @@ Tanin Vahy is the first dramatic spoken translation of the Holy Quran, awarded t
 - **State Management:** GetX
 - **Source Control:** GitHub
 - **Project Management:** Jira
-- **Deployment:** Café Bazaar (Over 20,000 downloads), App Store
+- **Deployment:** Café Bazaar (100,000+ installs), App Store
 - **Testing:** Unit test, Widget test
 - **Development Process:** TDD
 
@@ -631,7 +656,7 @@ Attending My kargozar project, which is an application with more than 10,000 act
 - **End-to-End Delivery:** Managed full product lifecycle from development through App Store and Google Play publication
 
 ### Banking & Financial Services
-- **ToBank Innovation:** Led development of official digital banking solution serving millions of Iranian users with secure financial services
+- **ToBank Innovation:** Led Flutter development of ToBank, the neobank of Tourism Bank (1.1M+ installs on Café Bazaar), with secure financial services
 - **Security Excellence:** Implemented enterprise-grade security with encrypted storage, device/session binding, anti-fraud logic, and E2E validation for high-value transactions
 - **Regulatory Compliance:** Delivered comprehensive, regulatory-compliant financial services modules with automated test coverage for all financial and security flows
 
@@ -641,7 +666,7 @@ Attending My kargozar project, which is an application with more than 10,000 act
 - **Seamless Deployment:** Orchestrated seamless, timely multi-platform launches across all major app stores
 
 ### Educational Technology
-- **Hamkelasi Success:** Built comprehensive school management system with 100,000+ downloads on multiple platforms
+- **Hamkelasi Success:** Built a school management super-app with 260K+ installs on Café Bazaar and 100K+ on Google Play
 - **User Engagement:** Created role-based access system serving students, parents, teachers, and administrative staff
 - **Real-time Communication:** Implemented internal messaging and notification systems without additional costs
 
@@ -656,7 +681,7 @@ Attending My kargozar project, which is an application with more than 10,000 act
 - **Security Monitoring:** Built comprehensive vehicle security and health monitoring systems
 
 ### AI-Agent Engineering
-- **App Studio:** Built the AI-agent workflow behind 200+ server-driven screens of the next ToBank app: skills, subagents, MCP servers, validators and evals
+- **ToBank SDUI:** Built the AI-agent workflow behind 200+ server-driven screens of the next ToBank app: skills, subagents, MCP servers, validators and evals
 - **Open-source agent tooling:** Codex Account Manager (13★), Helm and Windows Manager, all usable by people and by AI agents
 - **Modern Architecture:** Applied Clean Architecture, TDD, DDD principles across all projects
 
@@ -664,9 +689,9 @@ Attending My kargozar project, which is an application with more than 10,000 act
 - **Tanin Vahy Recognition:** Developed award-winning dramatic spoken translation of the Holy Quran, recognized by the President of Iran
 - **Audio Excellence:** Created immersive audio experiences with 160+ voice actors and professional sound design
 
-## Current Focus
+## Right Now
 
-- **Server-driven UI + AI agents:** App Studio, the next ToBank app
+- **Server-driven UI + AI agents:** ToBank SDUI, the next ToBank app
 - **AI-powered apps:** Home Palette: AI Decor & Design
 - **Open-source agent tooling:** Codex Account Manager, Helm, Windows Manager
 - **Freelance:** open to remote Flutter and AI projects. [Email me](mailto:alisinaiasl@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/alisinaee)

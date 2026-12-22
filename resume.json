@@ -5,7 +5,7 @@
     "label": "Senior Flutter Developer & AI-Agent Engineer",
     "email": "alisinaiasl@gmail.com",
     "url": "https://github.com/alisinaee",
-    "summary": "Senior Flutter developer with 6+ years of shipping production apps for iOS, Android and the web. Currently builds ToBank SDUI, the server-driven next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari), which has 1.1M+ installs on Cafe Bazaar alone. Runs most engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and builds the tooling that keeps them reliable: MCP servers, agent skills, subagents, validators and evals. Open to remote freelance and contract projects.",
+    "summary": "Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). Currently builds ToBank SDUI, the server-driven next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari), which has 1.1M+ installs on Cafe Bazaar alone. Runs most engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and builds the tooling that keeps them reliable: MCP servers, agent skills, subagents, validators and evals. Publishes LogSpy, a remote debugging package for Flutter, on pub.dev. Open to remote freelance and contract projects.",
     "location": {
       "city": "Tehran",
       "countryCode": "IR"
@@ -118,7 +118,7 @@
       "endDate": "2021-09",
       "summary": "Global VPN app (V2Ray, Shadowsocks, Trojan) with no sign-up and a strict no-logging policy.",
       "highlights": [
-        "200K+ downloads on the App Store and 1K+ on Google Play",
+        "200K+ downloads on the App Store and 5K+ on Google Play",
         "Smart server selection on Wi-Fi, 5G, LTE and every mobile carrier"
       ]
     },
@@ -262,6 +262,17 @@
   ],
   "projects": [
     {
+      "name": "LogSpy",
+      "url": "https://pub.dev/packages/logspy",
+      "description": "Flutter package on pub.dev for remote debugging: console, errors, network calls, screens and storage from any device, live in the browser, with a CLI and an MCP server for AI agents.",
+      "keywords": [
+        "Flutter",
+        "Dart",
+        "DevTools",
+        "MCP"
+      ]
+    },
+    {
       "name": "Codex Account Manager",
       "url": "https://github.com/alisinaee/Codex-Account-Manager",
       "description": "Desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications and auto-switch.",
@@ -302,7 +313,7 @@
     }
   ],
   "meta": {
-    "lastModified": "2026-12-14",
+    "lastModified": "2026-12-22",
     "canonical": "https://github.com/alisinaee/alisinaee/blob/main/resume.json"
   }
 }

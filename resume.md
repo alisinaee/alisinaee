@@ -5,14 +5,15 @@ Open to remote freelance and contract projects.
 - Email: alisinaiasl@gmail.com
 - LinkedIn: https://www.linkedin.com/in/alisinaee
 - GitHub: https://github.com/alisinaee
+- pub.dev: https://pub.dev/packages/logspy
 - Location: Tehran, Iran (remote)
 - Resume PDF: [AliSinaee.pdf](AliSinaee.pdf) · plain version for applicant-tracking systems: [AliSinaee-ATS.pdf](AliSinaee-ATS.pdf) · JSON Resume: [resume.json](resume.json)
 
 ## Summary
 
-Senior Flutter developer with 6+ years of shipping production apps for iOS, Android and the web. I currently build **ToBank SDUI**, the server-driven next version of **ToBank**, the neobank of **Tourism Bank (Bank Gardeshgari)**, which has 1.1M+ installs on Café Bazaar alone. Earlier I built a school super-app with 260K+ installs and, on my own, an AI interior-design app on the App Store.
+Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). I currently build **ToBank SDUI**, the server-driven next version of **ToBank**, the neobank of **Tourism Bank (Bank Gardeshgari)**, which has 1.1M+ installs on Café Bazaar alone. Earlier I built a school super-app with 260K+ installs and, on my own, an AI interior-design app on the App Store.
 
-I run most of my engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and build the tooling that keeps them reliable on real codebases: MCP servers, agent skills, subagents, validators and evals.
+I run most of my engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and build the tooling that keeps them reliable on real codebases: MCP servers, agent skills, subagents, validators and evals. I also publish **LogSpy**, a remote debugging package for Flutter, on pub.dev.
 
 ### How I can help
 
@@ -108,7 +109,7 @@ Project · Vilnius, Lithuania · Mar 2021 – Sep 2021
 
 Global VPN app with servers in America, Europe and Asia (V2Ray, Shadowsocks, Trojan), with no sign-up and a strict no-logging policy.
 
-- **200K+ downloads** on the App Store and 1K+ on Google Play
+- **200K+ downloads** on the App Store and 5K+ on Google Play
 - Smart server selection; works on Wi-Fi, 5G, LTE and every mobile carrier
 
 Stack: Flutter, Riverpod with hooks, Clean Architecture, Go, PHP
@@ -139,6 +140,7 @@ Links: [radargps.org](https://radargps.org/) · [Café Bazaar](https://cafebazaa
 
 ## Open-source projects
 
+- **[LogSpy](https://pub.dev/packages/logspy):** my Flutter package on pub.dev for remote debugging: console, errors, network calls, screens and storage from any device, live in the browser, with a CLI and an MCP server for AI agents ([live demo](https://alisinaee.github.io/logspy/), [source](https://github.com/alisinaee/logspy))
 - **[Codex Account Manager](https://github.com/alisinaee/Codex-Account-Manager):** desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications and auto-switch (macOS, Windows, Linux; Electron and Python)
 - **[Helm](https://github.com/alisinaee/helm):** live dashboard and job tracker for projects built with Claude Code. People use the GUI; AI agents use the same data through a `--json` CLI (Python standard library only)
 - **[Lightning](https://github.com/alisinaee/Lightning):** download manager that combines Wi-Fi, Ethernet, tethering and VPN to fetch one file over every network at once (Electron, React, TypeScript)
@@ -151,7 +153,7 @@ Links: [radargps.org](https://radargps.org/) · [Café Bazaar](https://cafebazaa
 - **AI agents and LLMs:** Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot · MCP servers, agent skills, subagents, agent rules, validators and hooks, eval harnesses, prompt engineering, LLM features in apps
 - **Architecture:** Server-driven UI (STAC), Clean Architecture, modular monorepo (Melos), BLoC, MVVM, MVC, Repository, SOLID, TDD, DDD
 - **Tools and CI/CD:** Git, GitHub, GitLab, Bitbucket, Fastlane, Codemagic, Firebase, Sentry, Xcode, Android Studio, VS Code, Postman, Swagger, Figma, Jira, Notion
-- **Key packages:** flutter_bloc, riverpod, get_it, injectable, dio, retrofit, freezed, json_serializable, go_router, auto_route, hive, sqlite3, grpc, protobuf, rxdart, flutter_blue_plus, nordic_dfu, stomp, just_audio, record, lottie, in_app_purchase, STAC
+- **Key packages:** LogSpy (my own), flutter_bloc, riverpod, get_it, injectable, dio, retrofit, freezed, json_serializable, go_router, auto_route, hive, sqlite3, grpc, protobuf, rxdart, flutter_blue_plus, nordic_dfu, stomp, just_audio, record, lottie, in_app_purchase, STAC
 
 ## Education and languages
 

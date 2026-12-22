@@ -24,13 +24,13 @@ import sys, pymupdf
 meta = {
     "title": "Ali Sinaee - Senior Flutter Developer and AI-Agent Engineer - Resume",
     "author": "Ali Sinaee",
-    "subject": "Senior Flutter developer (6+ years). Currently builds ToBank SDUI, the server-driven "
+    "subject": "Senior Flutter developer since 2017 (9+ years). Currently builds ToBank SDUI, the server-driven "
                "next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari). AI-agent "
                "engineering with Claude Code, Codex, MCP servers, agent skills and evals.",
     "keywords": "Flutter, Dart, Senior Flutter Developer, Server-driven UI, SDUI, STAC, ToBank, "
                 "Tourism Bank, Bank Gardeshgari, fintech, mobile banking, AI agents, MCP, "
                 "Model Context Protocol, Claude Code, OpenAI Codex, LLM, BLoC, Clean Architecture, "
-                "iOS, Android, remote, freelance",
+                "iOS, Android, LogSpy, pub.dev, remote, freelance",
 }
 for path in sys.argv[1:]:
     doc = pymupdf.open(path)

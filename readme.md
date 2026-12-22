@@ -17,8 +17,8 @@
   <a href="mailto:alisinaiasl@gmail.com" target="_blank">
     <img height="50" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://instagram.com/alisinaee" target="_blank">
-    <img height="50" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <a href="https://pub.dev/packages/logspy" target="_blank">
+    <img height="50" src="https://img.shields.io/badge/LogSpy_on_pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="LogSpy on pub.dev"/>
   </a>
 </p>
 
@@ -87,6 +87,7 @@ The AI-agent system behind ToBank SDUI is described in [Current Focus: ToBank SD
 
 | Project | What it does |
 |---|---|
+| [LogSpy](https://pub.dev/packages/logspy) | My Flutter package on pub.dev for remote debugging: console, errors, network calls, screens and storage from any device, live in your browser. Comes with a CLI and an MCP server for AI agents. [Live demo](https://alisinaee.github.io/logspy/) · [Source](https://github.com/alisinaee/logspy) |
 | [Codex Account Manager](https://github.com/alisinaee/Codex-Account-Manager) | Desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications, auto-switch (macOS, Windows, Linux) |
 | [Helm](https://github.com/alisinaee/helm) | Live dashboard and job tracker for projects built with Claude Code. People use the GUI; AI agents use the same data through a `--json` CLI |
 | [Windows Manager](https://github.com/alisinaee/windows-manager) | macOS menu bar app that saves and restores window layouts, with a `wm` CLI for scripts and AI agents (Swift) |
@@ -628,6 +629,7 @@ Attending My kargozar project, which is an application with more than 10,000 act
 ## Key Flutter Packages
 
 ### Core Development
+- [`logspy`](https://pub.dev/packages/logspy), my own package for remote debugging
 - `flutter_localizations`, `shared_preferences`, `dio`, `json_annotation`
 - `lottie`, `riverpod`, `audioplayers`, `just_audio`, `audio_service`, `record`
 - `freezed_annotation`, `Provider`, `bloc/flutter_bloc`, `GetX`
@@ -693,6 +695,7 @@ Attending My kargozar project, which is an application with more than 10,000 act
 
 - **Server-driven UI + AI agents:** ToBank SDUI, the next ToBank app
 - **AI-powered apps:** Home Palette: AI Decor & Design
+- **Flutter package:** [LogSpy](https://pub.dev/packages/logspy), remote debugging from any device
 - **Open-source agent tooling:** Codex Account Manager, Helm, Windows Manager
 - **Freelance:** open to remote Flutter and AI projects. [Email me](mailto:alisinaiasl@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/alisinaee)
 

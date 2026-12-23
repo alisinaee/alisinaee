@@ -11,6 +11,9 @@
 </p>
 
 <p align="center">
+  <a href="https://alisinaee.github.io" target="_blank">
+    <img height="50" src="https://img.shields.io/badge/Web_Resume-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Web resume: alisinaee.github.io"/>
+  </a>
   <a href="https://www.linkedin.com/in/alisinaee" target="_blank">
     <img height="50" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -23,7 +26,7 @@
 </p>
 
 <p align="center">
-  Resume: <a href="https://github.com/alisinaee/alisinaee/raw/main/AliSinaee.pdf">PDF</a> · <a href="https://github.com/alisinaee/alisinaee/raw/main/AliSinaee-ATS.pdf">plain PDF for ATS</a> · <a href="resume.md">Markdown</a> · <a href="resume.json">JSON Resume</a>
+  Resume: <a href="https://alisinaee.github.io"><b>alisinaee.github.io</b></a> · <a href="https://github.com/alisinaee/alisinaee/raw/main/AliSinaee.pdf">PDF</a> · <a href="https://github.com/alisinaee/alisinaee/raw/main/AliSinaee-ATS.pdf">plain PDF for ATS</a> · <a href="resume.md">Markdown</a> · <a href="resume.json">JSON Resume</a>
 </p>
 
 ## Current Focus: ToBank SDUI

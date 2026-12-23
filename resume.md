@@ -3,6 +3,7 @@
 Open to remote freelance and contract projects.
 
 - Email: alisinaiasl@gmail.com
+- Website: https://alisinaee.github.io (this resume on the web)
 - LinkedIn: https://www.linkedin.com/in/alisinaee
 - GitHub: https://github.com/alisinaee
 - pub.dev: https://pub.dev/packages/logspy

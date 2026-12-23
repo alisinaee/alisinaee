@@ -4,7 +4,7 @@
     "name": "Ali Sinaee",
     "label": "Senior Flutter Developer & AI-Agent Engineer",
     "email": "alisinaiasl@gmail.com",
-    "url": "https://github.com/alisinaee",
+    "url": "https://alisinaee.github.io",
     "summary": "Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). Currently builds ToBank SDUI, the server-driven next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari), which has 1.1M+ installs on Cafe Bazaar alone. Runs most engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and builds the tooling that keeps them reliable: MCP servers, agent skills, subagents, validators and evals. Publishes LogSpy, a remote debugging package for Flutter, on pub.dev. Open to remote freelance and contract projects.",
     "location": {
       "city": "Tehran",
@@ -313,7 +313,7 @@
     }
   ],
   "meta": {
-    "lastModified": "2026-12-22",
+    "lastModified": "2026-12-23",
     "canonical": "https://github.com/alisinaee/alisinaee/blob/main/resume.json"
   }
 }

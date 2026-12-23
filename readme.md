@@ -36,7 +36,7 @@
   <img src="docs/resume/logos/co_tourismbank.png" width="64" height="64" alt="Tourism Bank logo">
 </p>
 
-**ToBank SDUI is the next ToBank app, built as server-driven UI with an AI-agent workflow.** ToBank is the neobank and virtual branch of **Tourism Bank (Bank Gardeshgari)**, with **1.6M+ installs** (1.1M+ on Café Bazaar, 500K+ on Myket). I work on it as a Senior Flutter Developer at **IPAAM Fintech (Gardesh Pay)**, Jul 2026 – present.
+**ToBank SDUI is the next ToBank app, built as server-driven UI with an AI-agent workflow.** ToBank is the neobank and virtual branch of **Tourism Bank (Bank Gardeshgari)**, with **1.6M+ installs** (1.1M+ on Café Bazaar, 500K+ on Myket). I work on it as a Senior Flutter Developer at **Arsham - IPAAM Fintech**, Jul 2026 – present.
 
 In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so Android, iOS and the web change together, without an app-store release. I build the screens, the AI-agent system that writes and reviews them, and features in the runtime itself.
 
@@ -76,7 +76,7 @@ One Flutter engine turns the JSON from the server into a complete banking app fo
 **Companies and clients:**
 
 <table>
-  <tr><td align="center" width="12%"><a href="https://www.linkedin.com/company/gardeshpay/"><img src="docs/resume/logos/co_ipaam.png" width="56" height="56" alt="IPAAM Fintech icon"></a><br><sub><b>IPAAM Fintech</b><br>Gardesh Pay</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/tourism-bank/"><img src="docs/resume/logos/co_tourismbank.png" width="56" height="56" alt="Tourism Bank icon"></a><br><sub><b>Tourism Bank</b><br>ToBank client</sub></td><td align="center" width="12%"><a href="https://hamkelasi.co/"><img src="docs/resume/logos/co_hamkelasi.png" width="56" height="56" alt="Hamkelasi System icon"></a><br><sub><b>Hamkelasi System</b><br>Rastak</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/71456727/"><img src="docs/resume/logos/co_dolphin.png" width="56" height="56" alt="Dolphin Spadana icon"></a><br><sub><b>Dolphin Spadana</b><br>IoT</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/68652130/"><img src="docs/resume/logos/co_raimun.png" width="56" height="56" alt="Raimun icon"></a><br><sub><b>Raimun</b><br>Tanin Vahy</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/10209752/"><img src="docs/resume/logos/co_entekhab.png" width="56" height="56" alt="Entekhab icon"></a><br><sub><b>Entekhab</b><br>EPS Man</sub></td></tr>
+  <tr><td align="center" width="12%"><a href="https://www.linkedin.com/company/gardeshpay/"><img src="docs/resume/logos/co_ipaam.png" width="56" height="56" alt="IPAAM Fintech icon"></a><br><sub><b>IPAAM Fintech</b><br>Arsham</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/tourism-bank/"><img src="docs/resume/logos/co_tourismbank.png" width="56" height="56" alt="Tourism Bank icon"></a><br><sub><b>Tourism Bank</b><br>ToBank client</sub></td><td align="center" width="12%"><a href="https://hamkelasi.co/"><img src="docs/resume/logos/co_hamkelasi.png" width="56" height="56" alt="Hamkelasi System icon"></a><br><sub><b>Hamkelasi System</b><br>Rastak</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/71456727/"><img src="docs/resume/logos/co_dolphin.png" width="56" height="56" alt="Dolphin Spadana icon"></a><br><sub><b>Dolphin Spadana</b><br>IoT</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/68652130/"><img src="docs/resume/logos/co_raimun.png" width="56" height="56" alt="Raimun icon"></a><br><sub><b>Raimun</b><br>Tanin Vahy</sub></td><td align="center" width="12%"><a href="https://www.linkedin.com/company/10209752/"><img src="docs/resume/logos/co_entekhab.png" width="56" height="56" alt="Entekhab icon"></a><br><sub><b>Entekhab</b><br>EPS Man</sub></td></tr>
 </table>
 
 ## About Me
@@ -274,50 +274,8 @@ The AI-agent system behind ToBank SDUI is described in [Current Focus: ToBank SD
 
 ## Professional Experience
 
-### Senior Flutter Developer (Freelance / Side Project) - Oct 2024 - Present
-**IDA Company** | Remote
-
-**Project:** Home Palette: AI Decor & Design - AI-powered home decoration and room remodeling app
-
-**Project Description:**
-Home Palette is an AI-powered interior design and home decoration application that helps users visualize and redesign their living spaces. Users can capture photos of any room and use advanced AI to generate realistic redesign suggestions, experiment with different furniture arrangements, wall colors, flooring options, and decor styles. The app provides house renovation and room remodeling capabilities powered by cutting-edge artificial intelligence, making professional interior design accessible to everyone.
-
-**My Role:**
-- **Sole Flutter Developer** — Fully designed and built the entire Flutter application from scratch for both iOS and Android
-- Implemented AI-driven room redesign features with image processing and real-time AI generation
-- Developed in-app purchase flows and subscription management for both platforms
-- Handled App Store and Google Play submission, review processes, and ongoing releases
-- Integrated third-party AI services for interior design generation and photo processing
-- Optimized app performance for smooth image handling and AI processing workflows
-
-**Architecture & Tools:**
-- **Architecture:** Clean Architecture
-- **State Management:** BLoC
-- **Source Control:** GitHub
-- **Deployment:** App Store, Google Play
-- **Development Process:** TDD, DDD
-
-**Platforms:** Android, iOS
-
-**Technologies:**
-- **Core:** Dart & Flutter (cross-platform)
-- **AI Integration:** AI-powered room redesign and interior decoration generation
-- **Image Processing:** Photo capture, image manipulation, and AI-enhanced visualization
-- **Monetization:** In-app purchases and subscription management
-- **Analytics & Monitoring:** Crash reporting and user analytics
-
-**Related Links:**
-- [App Store](https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814)
-
-**Key Achievements:**
-- Solely built and launched a complete AI-powered interior design application on both iOS and Android from the ground up
-- Successfully published on the App Store with seamless AI-driven room redesign experience
-- Delivered a polished, production-ready product combining Flutter expertise with AI/ML integration
-
----
-
 ### Senior Flutter Developer - Oct 2024 - Present
-**IPAAM Fintech (Gardesh Pay) · ToBank, the neobank of Tourism Bank (Bank Gardeshgari)** | Tehran, Iran
+**ToBank, Arsham - IPAAM Fintech, Tourism Bank** | Tehran, Iran
 
 **Project:** ToBank, the neobank and virtual branch of Tourism Bank (1.6M+ installs: 1.1M+ on Café Bazaar, 500K+ on Myket)
 
@@ -379,6 +337,48 @@ ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari), lau
 - Delivered comprehensive, regulatory-compliant financial services modules, now with 1.6M+ installs
 - Automated deep test coverage for all financial and security flows, drastically reducing incidents and regressions
 - Orchestrated seamless, timely multi-platform launches across all app stores
+
+---
+
+### Senior Flutter Developer (Freelance / Side Project) - Oct 2024 - Present
+**IDA Company** | Remote
+
+**Project:** Home Palette: AI Decor & Design - AI-powered home decoration and room remodeling app
+
+**Project Description:**
+Home Palette is an AI-powered interior design and home decoration application that helps users visualize and redesign their living spaces. Users can capture photos of any room and use advanced AI to generate realistic redesign suggestions, experiment with different furniture arrangements, wall colors, flooring options, and decor styles. The app provides house renovation and room remodeling capabilities powered by cutting-edge artificial intelligence, making professional interior design accessible to everyone.
+
+**My Role:**
+- **Sole Flutter Developer** — Fully designed and built the entire Flutter application from scratch for both iOS and Android
+- Implemented AI-driven room redesign features with image processing and real-time AI generation
+- Developed in-app purchase flows and subscription management for both platforms
+- Handled App Store and Google Play submission, review processes, and ongoing releases
+- Integrated third-party AI services for interior design generation and photo processing
+- Optimized app performance for smooth image handling and AI processing workflows
+
+**Architecture & Tools:**
+- **Architecture:** Clean Architecture
+- **State Management:** BLoC
+- **Source Control:** GitHub
+- **Deployment:** App Store, Google Play
+- **Development Process:** TDD, DDD
+
+**Platforms:** Android, iOS
+
+**Technologies:**
+- **Core:** Dart & Flutter (cross-platform)
+- **AI Integration:** AI-powered room redesign and interior decoration generation
+- **Image Processing:** Photo capture, image manipulation, and AI-enhanced visualization
+- **Monetization:** In-app purchases and subscription management
+- **Analytics & Monitoring:** Crash reporting and user analytics
+
+**Related Links:**
+- [App Store](https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814)
+
+**Key Achievements:**
+- Solely built and launched a complete AI-powered interior design application on both iOS and Android from the ground up
+- Successfully published on the App Store with seamless AI-driven room redesign experience
+- Delivered a polished, production-ready product combining Flutter expertise with AI/ML integration
 
 ### Senior Flutter Expert & PM - Jun 2024 - Oct 2024
 **DUSK VPN Project** | Tehran, Iran

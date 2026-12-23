@@ -27,9 +27,9 @@ I run most of my engineering through AI coding agents (Claude Code, OpenAI Codex
 ## Current focus: ToBank SDUI
 
 **ToBank SDUI: the next ToBank app, built as server-driven UI with an AI-agent workflow**
-Senior Flutter Developer · IPAAM Fintech (Gardesh Pay), for ToBank, the neobank of Tourism Bank (Bank Gardeshgari) · Tehran · Jul 2026 – Present
+Senior Flutter Developer · ToBank, Arsham - IPAAM Fintech, Tourism Bank · Tehran · Jul 2026 – Present
 
-ToBank is the neobank and virtual branch of Tourism Bank, one of Iran's private banks. In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so Android, iOS and the web change together, without an app-store release. I build the screens, the AI-agent system that writes and reviews them, and features in the runtime itself.
+ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari), one of Iran's private banks. In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so Android, iOS and the web change together, without an app-store release. I build the screens, the AI-agent system that writes and reviews them, and features in the runtime itself.
 
 - **Server-driven UI:** 200+ screens written and maintained as JSON flows (STAC), rendered by a Flutter runtime; 580+ commits since July 2026
 - **Agent skills and subagents:** 12 skills; one subagent writes a page, a read-only one reviews it
@@ -47,7 +47,7 @@ Company projects; the source is private.
 
 ## Experience
 
-### Senior Flutter Developer · ToBank — IPAAM Fintech (Gardesh Pay), for Tourism Bank (Bank Gardeshgari)
+### Senior Flutter Developer · ToBank, Arsham - IPAAM Fintech, Tourism Bank
 Full-time · Tehran · Oct 2024 – Present
 
 ToBank (Android, iOS, Web) is the neobank of Tourism Bank: account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. **1.6M+ installs** (1.1M+ on Café Bazaar, 500K+ on Myket).

@@ -466,8 +466,10 @@ Hamkelasi Smart Super App is a comprehensive and integrated application for mana
 **Languages & Frameworks:** Dart Flutter
 
 **Related Links:**
-- [Company Website](https://hamkelasi.co/)
+- [App page](https://hamkelasi.co/app/)
 - [Café Bazaar](https://cafebazaar.ir/app/com.hamkelasisoftware.app)
+- [iPhone web app, how to install it](https://hamkelasi.co/app/help/)
+- [Company Website](https://hamkelasi.co/)
 
 ### Senior Flutter Expert - Mar 2021 - Sep 2021
 **Aban VPN** | Vilnius, Lithuania

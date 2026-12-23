@@ -102,7 +102,7 @@ School-management super-app for students, parents, teachers and staff: online cl
 - Offline class register for teachers, audio recording and playback, multiple app flavors
 
 Stack: Flutter, GetX, Clean Architecture, REST, WebSocket, STOMP, Jira
-Links: [hamkelasi.co](https://hamkelasi.co/) · [Café Bazaar](https://cafebazaar.ir/app/com.hamkelasisoftware.app)
+Links: [hamkelasi.co/app](https://hamkelasi.co/app/) · [Café Bazaar](https://cafebazaar.ir/app/com.hamkelasisoftware.app) · [iPhone web app](https://hamkelasi.co/app/help/)
 
 ### Senior Flutter Expert · Aban VPN
 Project · Vilnius, Lithuania · Mar 2021 – Sep 2021

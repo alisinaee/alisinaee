@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://alisinaee.github.io" target="_blank">
-    <img height="50" src="https://img.shields.io/badge/Web_Resume-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Web resume: alisinaee.github.io"/>
+    <img height="50" src="https://img.shields.io/badge/Web_Resume-000000?style=for-the-badge" alt="Web resume: alisinaee.github.io"/>
   </a>
   <a href="https://www.linkedin.com/in/alisinaee" target="_blank">
     <img height="50" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>

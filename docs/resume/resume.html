@@ -26,7 +26,7 @@
   html, body { margin: 0; padding: 0; }
   body {
     font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: 8.4pt; line-height: 1.37; color: var(--ink);
+    font-size: 8.2pt; line-height: 1.33; color: var(--ink);
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   a { color: inherit; text-decoration: underline; text-decoration-color: #b5b5b5; text-underline-offset: 1.5px; }
@@ -74,7 +74,7 @@
   .note { color: var(--muted); font-style: italic; }
 
   /* Jobs */
-  .job { display: grid; grid-template-columns: 11mm 1fr; gap: 3.4mm; padding: 2.4mm 0; border-top: 1px solid #ececec; break-inside: avoid; }
+  .job { display: grid; grid-template-columns: 11mm 1fr; gap: 3.4mm; padding: 2.1mm 0; border-top: 1px solid #ececec; break-inside: avoid; }
   .job:first-of-type { border-top: 0; padding-top: .4mm; }
   .job .icon img { width: 11mm; height: 11mm; border-radius: 2.6mm; border: 1px solid var(--line); object-fit: cover; display: block; }
   .job-top { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
@@ -129,7 +129,7 @@
 
 <section class="card">
   <h2>Summary</h2>
-  <p>Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). I currently build <b>ToBank SDUI</b>, the server-driven next version of <b>ToBank</b>, the neobank of <b>Tourism Bank (Bank Gardeshgari)</b>, which has 1.1M+ installs on Café Bazaar alone. Earlier I built a school super-app with 260K+ installs and, on my own, an AI interior-design app on the App Store.</p>
+  <p>Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). I currently build <b>ToBank SDUI</b>, the server-driven next version of <b>ToBank</b>, the neobank of <b>Tourism Bank (Bank Gardeshgari)</b>, which has 1.6M+ installs (1.1M+ on Café Bazaar, 500K+ on Myket). Earlier I built a school super-app with 260K+ installs and, on my own, an AI interior-design app on the App Store.</p>
   <p>I run most of my engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and build the tooling that keeps them reliable on real codebases: MCP servers, agent skills, subagents, validators and evals.</p>
   <h3>How I can help</h3>
   <ul class="help">
@@ -154,7 +154,7 @@
       <div class="focus-meta">Senior Flutter Developer · IPAAM Fintech (Gardesh Pay), for ToBank, the neobank of Tourism Bank (Bank Gardeshgari) · Tehran · Jul 2026 – Present</div>
     </div>
   </div>
-  <p>ToBank is the neobank and virtual branch of Tourism Bank, one of Iran's private banks. In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so screens change without an app-store release. I build the screens and the AI-agent system that writes and reviews them.</p>
+  <p>ToBank is the neobank and virtual branch of Tourism Bank, one of Iran's private banks. In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so Android, iOS and the web change together, without an app-store release. I build the screens, the AI-agent system that writes and reviews them, and features in the runtime itself.</p>
   <div class="metrics">
     <div><b>200+</b> server-driven screens</div>
     <div><b>580+</b> commits since Jul 2026</div>
@@ -165,10 +165,16 @@
     <li><b>Server-driven UI:</b> 200+ screens written and maintained as JSON flows (STAC), rendered by a Flutter runtime</li>
     <li><b>Agent skills and subagents:</b> 12 skills; one subagent writes a page, a read-only one reviews it</li>
     <li><b>MCP servers</b> for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine</li>
-    <li><b>Validators and hooks</b> that lint every flow and hold risky steps (uploads, runtime changes, pushes) for human approval</li>
-    <li><b>Eval harness</b> of 30 graded tasks to measure agent quality when rules or models change; <b>one shared rule file</b> for Claude Code, Codex, Gemini CLI, Cursor and Grok</li>
+    <li><b>Machines check every page first:</b> a linter with 40+ rules, a headless render in the real Flutter runtime, and a human yes for risky steps</li>
+    <li><b>Eval harness</b> of 30 real tasks and 8 graders to measure agent quality when rules or models change; <b>one shared rule file</b> for Claude Code, Codex, Gemini CLI, Cursor and Grok</li>
   </ul>
-  <p class="note" style="margin:0">Company project; the source is private.</p>
+  <p><b>The engine under it: AppStudio Runtime</b> (team project, since Oct 2026). One Flutter engine turns the JSON from the server into a complete banking app for Android, iOS and the web, with 144 widgets and 52 actions. My part:</p>
+  <ul>
+    <li>Built push notifications for Android, iOS and the PWA in one service, with Firebase</li>
+    <li>Made face-video identity checks reliable in the app and the browser, from permissions to camera and microphone errors</li>
+    <li>Fixed what people feel: a capped image cache, uploads that survive a token refresh, a real back button on the web</li>
+  </ul>
+  <p class="note" style="margin:0">Company projects; the source is private.</p>
 </section>
 
 <section class="card oss">
@@ -190,17 +196,17 @@
     <div class="job-body">
       <div class="job-top"><div class="job-title">Senior Flutter Developer · ToBank</div><div class="date">Oct 2024 – Present</div></div>
       <div class="job-meta"><img src="logos/co_ipaam.png" alt="IPAAM Fintech logo">IPAAM Fintech (Gardesh Pay) · for Tourism Bank (Bank Gardeshgari) · Full-time · Tehran</div>
-      <p>ToBank (Android, iOS, Web) is the neobank of Tourism Bank: account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. <b>1.1M+ installs on Café Bazaar.</b></p>
+      <p>ToBank (Android, iOS, Web) is the neobank of Tourism Bank: account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. <b>1.6M+ installs</b> (1.1M+ on Café Bazaar, 500K+ on Myket).</p>
       <ul>
         <li><b>Since Jul 2026: ToBank SDUI</b>, the server-driven next version of the app, and its AI-agent workflow (see Current Focus)</li>
         <li>Led Flutter development of financial and security-critical modules: wallet, Shetab transfers and bill payment</li>
         <li>Built authentication and device security: OTP, biometric login, session and device binding, encrypted storage</li>
-        <li>Worked with backend and DevOps on anti-fraud checks, end-to-end validation of high-value transactions and regulatory compliance</li>
+        <li>Worked with backend and DevOps on anti-fraud checks, validation of high-value transactions and regulatory compliance</li>
         <li>Automated unit, widget and integration tests for financial and security flows; regular code reviews and audits</li>
         <li>Shipped multi-platform releases to Google Play, iOS channels and the major Iranian app stores (Café Bazaar, Myket)</li>
       </ul>
       <div class="stack"><b>Stack:</b> Flutter, Dart, STAC (server-driven UI), BLoC, GetX, Clean Architecture, Melos monorepo, Dio, Firebase, Sentry, Fastlane, TDD, DDD, full RTL</div>
-      <div class="links"><b>Links:</b> <a href="https://tobank.ir/">tobank.ir</a> · <a href="https://cafebazaar.ir/app/com.gardeshpay.app">Café Bazaar</a> · <a href="https://myket.ir/app/com.gardeshpay.app">Myket</a></div>
+      <div class="links"><b>Links:</b> <a href="https://tobank.ir/">tobank.ir</a> · <a href="https://pwa.tobank.ir/">Web app</a> · <a href="https://www.linkedin.com/company/tobank/">LinkedIn</a> · <a href="https://t.me/tobank">Telegram</a> · <a href="https://cafebazaar.ir/app/com.gardeshpay.app">Café Bazaar</a> · <a href="https://myket.ir/app/com.gardeshpay.app">Myket</a> · <a href="https://www.tourismbank.ir/">Tourism Bank</a> · <a href="https://ipaam.ir/">IPAAM</a> · <a href="https://www.tehrantimes.com/news/532998/TOBANK-Driving-Digital-Transformation-and-Smart-Banking-Innovation">Tehran Times</a> · <a href="https://www.zoomit.ir/tech-iran/413897-best-iranian-neobanks/">Zoomit</a></div>
     </div>
   </article>
 
@@ -323,6 +329,7 @@
   <p><b>Mobile and languages</b> Flutter and Dart (expert) · Swift, Kotlin, Java, Python, Django, PHP, Laravel, Vue.js, SQL / MySQL, C / C++, C# (working) · Go (basic)</p>
   <p><b>State management</b> BLoC / Cubit, GetX, Provider, Riverpod</p>
   <p><b>AI agents and LLMs</b> Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot · MCP servers, agent skills, subagents, agent rules, validators and hooks, eval harnesses, prompt engineering, LLM features in apps</p>
+  <p><b>Security and identity</b> OTP and biometrics, end-to-end encryption, Android Keystore, iOS Keychain, WebCrypto, certificates and PDF signing, device and session binding, face and video identity checks</p>
   <p><b>Architecture</b> Server-driven UI (STAC), Clean Architecture, modular monorepo (Melos), BLoC, MVVM, MVC, Repository, SOLID, TDD, DDD</p>
   <p><b>Tools and CI/CD</b> Git, GitHub, GitLab, Bitbucket, Fastlane, Codemagic, Firebase, Sentry, Xcode, Android Studio, VS Code, Postman, Swagger, Figma, Jira, Notion</p>
   <p><b>Key packages</b> LogSpy (my own), flutter_bloc, riverpod, get_it, injectable, dio, retrofit, freezed, json_serializable, go_router, auto_route, hive, sqlite3, grpc, protobuf, rxdart, flutter_blue_plus, nordic_dfu, stomp, just_audio, record, lottie, in_app_purchase, STAC</p>

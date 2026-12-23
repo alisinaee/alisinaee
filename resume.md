@@ -12,7 +12,7 @@ Open to remote freelance and contract projects.
 
 ## Summary
 
-Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). I currently build **ToBank SDUI**, the server-driven next version of **ToBank**, the neobank of **Tourism Bank (Bank Gardeshgari)**, which has 1.1M+ installs on Café Bazaar alone. Earlier I built a school super-app with 260K+ installs and, on my own, an AI interior-design app on the App Store.
+Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). I currently build **ToBank SDUI**, the server-driven next version of **ToBank**, the neobank of **Tourism Bank (Bank Gardeshgari)**, which has 1.6M+ installs (1.1M+ on Café Bazaar, 500K+ on Myket). Earlier I built a school super-app with 260K+ installs and, on my own, an AI interior-design app on the App Store.
 
 I run most of my engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and build the tooling that keeps them reliable on real codebases: MCP servers, agent skills, subagents, validators and evals. I also publish **LogSpy**, a remote debugging package for Flutter, on pub.dev.
 
@@ -29,22 +29,28 @@ I run most of my engineering through AI coding agents (Claude Code, OpenAI Codex
 **ToBank SDUI: the next ToBank app, built as server-driven UI with an AI-agent workflow**
 Senior Flutter Developer · IPAAM Fintech (Gardesh Pay), for ToBank, the neobank of Tourism Bank (Bank Gardeshgari) · Tehran · Jul 2026 – Present
 
-ToBank is the neobank and virtual branch of Tourism Bank, one of Iran's private banks. In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so screens change without an app-store release. I build the screens and the AI-agent system that writes and reviews them.
+ToBank is the neobank and virtual branch of Tourism Bank, one of Iran's private banks. In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so Android, iOS and the web change together, without an app-store release. I build the screens, the AI-agent system that writes and reviews them, and features in the runtime itself.
 
 - **Server-driven UI:** 200+ screens written and maintained as JSON flows (STAC), rendered by a Flutter runtime; 580+ commits since July 2026
 - **Agent skills and subagents:** 12 skills; one subagent writes a page, a read-only one reviews it
 - **MCP servers** for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine
-- **Validators and hooks** that lint every flow and hold risky steps (uploads, runtime changes, pushes) for human approval
-- **Eval harness** of 30 graded tasks to measure agent quality when rules or models change; **one shared rule file** for Claude Code, Codex, Gemini CLI, Cursor and Grok
+- **Machines check every page first:** a linter with 40+ rules, a headless render in the real Flutter runtime, and hooks that hold risky steps (uploads, runtime changes, pushes) for human approval
+- **Eval harness** of 30 real tasks and 8 graders to measure agent quality when rules or models change; **one shared rule file** for Claude Code, Codex, Gemini CLI, Cursor and Grok
 
-Company project; the source is private.
+**The engine under it: AppStudio Runtime** (Oct 2026 – Present). One Flutter engine turns the JSON from the server into a complete banking app for Android, iOS and the web: **144 widgets and 52 actions**, state that binds to nested data, requests that are cached and paged, a first screen that opens without a network, signing keys that stay in the secure store of the device, and crash reports without personal data. It is a **team project**. My part:
+
+- Built push notifications for Android, iOS and the PWA in one service, with Firebase
+- Made face-video identity checks reliable in the app and the browser, from permissions to camera and microphone errors
+- Fixed what people feel: a capped image cache, uploads that survive a token refresh, a real back button on the web
+
+Company projects; the source is private.
 
 ## Experience
 
 ### Senior Flutter Developer · ToBank — IPAAM Fintech (Gardesh Pay), for Tourism Bank (Bank Gardeshgari)
 Full-time · Tehran · Oct 2024 – Present
 
-ToBank (Android, iOS, Web) is the neobank of Tourism Bank: account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. **1.1M+ installs on Café Bazaar.**
+ToBank (Android, iOS, Web) is the neobank of Tourism Bank: account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. **1.6M+ installs** (1.1M+ on Café Bazaar, 500K+ on Myket).
 
 - **Since Jul 2026: ToBank SDUI**, the server-driven next version of the app, and its AI-agent workflow (see Current focus)
 - Led Flutter development of financial and security-critical modules: wallet, Shetab transfers and bill payment
@@ -54,7 +60,9 @@ ToBank (Android, iOS, Web) is the neobank of Tourism Bank: account opening, Shet
 - Shipped multi-platform releases to Google Play, iOS channels and the major Iranian app stores (Café Bazaar, Myket)
 
 Stack: Flutter, Dart, STAC (server-driven UI), BLoC, GetX, Clean Architecture, Melos monorepo, Dio, Firebase, Sentry, Fastlane, TDD, DDD, full RTL
-Links: [tobank.ir](https://tobank.ir/) · [Café Bazaar](https://cafebazaar.ir/app/com.gardeshpay.app) · [Myket](https://myket.ir/app/com.gardeshpay.app)
+Links: [tobank.ir](https://tobank.ir/) · [Web app](https://pwa.tobank.ir/) · [LinkedIn](https://www.linkedin.com/company/tobank/) · [Telegram](https://t.me/tobank) · [Café Bazaar](https://cafebazaar.ir/app/com.gardeshpay.app) · [Myket](https://myket.ir/app/com.gardeshpay.app)
+The bank and the company: [Tourism Bank](https://www.tourismbank.ir/) ([LinkedIn](https://www.linkedin.com/company/tourism-bank/)) · [IPAAM](https://ipaam.ir/) ([LinkedIn](https://www.linkedin.com/company/gardeshpay/))
+Read about it: [Tehran Times](https://www.tehrantimes.com/news/532998/TOBANK-Driving-Digital-Transformation-and-Smart-Banking-Innovation) · [Zoomit](https://www.zoomit.ir/tech-iran/413897-best-iranian-neobanks/)
 
 ### Senior Flutter Developer (Freelance) · Home Palette — IDA Company
 Remote · Oct 2024 – Present

@@ -5,7 +5,7 @@
     "label": "Senior Flutter Developer & AI-Agent Engineer",
     "email": "alisinaiasl@gmail.com",
     "url": "https://alisinaee.github.io",
-    "summary": "Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). Currently builds ToBank SDUI, the server-driven next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari), which has 1.1M+ installs on Cafe Bazaar alone. Runs most engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and builds the tooling that keeps them reliable: MCP servers, agent skills, subagents, validators and evals. Publishes LogSpy, a remote debugging package for Flutter, on pub.dev. Open to remote freelance and contract projects.",
+    "summary": "Senior Flutter developer, shipping production apps for iOS, Android and the web since 2017 (9+ years). Currently builds ToBank SDUI, the server-driven next version of ToBank, the neobank of Tourism Bank (Bank Gardeshgari), which has 1.6M+ installs. Runs most engineering through AI coding agents (Claude Code, OpenAI Codex, Gemini CLI, Cursor) and builds the tooling that keeps them reliable: MCP servers, agent skills, subagents, validators and evals. Publishes LogSpy, a remote debugging package for Flutter, on pub.dev. Open to remote freelance and contract projects.",
     "location": {
       "city": "Tehran",
       "countryCode": "IR"
@@ -31,11 +31,23 @@
       "startDate": "2026-07",
       "summary": "ToBank SDUI: the next ToBank app, built as server-driven UI with an AI-agent workflow. ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari). Every screen is a JSON flow (STAC) rendered by a Flutter runtime. Company project; the source is private.",
       "highlights": [
-        "200+ server-driven screens written and maintained as JSON flows (STAC); 580+ commits since July 2026",
+        "200+ server-driven screens, from sign-in and identity checks to cards, loans and promissory notes, as JSON flows (STAC); 580+ commits since July 2026",
         "12 agent skills and 2 subagents: one writes a page, a read-only one reviews it",
         "MCP servers for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine",
-        "Validators and hooks that lint every flow and hold risky steps for human approval",
-        "Eval harness of 30 graded tasks; one shared rule file for Claude Code, Codex, Gemini CLI, Cursor and Grok"
+        "Machines check every page first: a linter with 40+ rules, a headless render in the real Flutter runtime, and hooks that hold risky steps for human approval",
+        "Eval harness of 30 real tasks and 8 graders; one shared rule file for Claude Code, Codex, Gemini CLI, Cursor and Grok"
+      ]
+    },
+    {
+      "name": "IPAAM Fintech (Gardesh Pay) - AppStudio Runtime",
+      "position": "Senior Flutter Developer",
+      "location": "Tehran, Iran",
+      "startDate": "2026-10",
+      "summary": "The core runtime of the next ToBank app, a team project: one Flutter engine that turns JSON from the server into a complete banking app for Android, iOS and the web, with 144 widgets and 52 actions. The source is private.",
+      "highlights": [
+        "Built push notifications for Android, iOS and the PWA in one service, with Firebase",
+        "Made face-video identity checks reliable in the app and the browser, from permissions to camera and microphone errors",
+        "Fixed what people feel: a capped image cache, uploads that survive a token refresh, a real back button on the web"
       ]
     },
     {
@@ -44,7 +56,7 @@
       "location": "Tehran, Iran",
       "url": "https://tobank.ir/",
       "startDate": "2024-10",
-      "summary": "ToBank (Android, iOS, Web) is the neobank of Tourism Bank (Bank Gardeshgari): account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. 1.1M+ installs on Cafe Bazaar.",
+      "summary": "ToBank (Android, iOS, Web) is the neobank of Tourism Bank (Bank Gardeshgari): account opening, Shetab card transfers, bill payment, top-up, wallet, insurance and loans. 1.6M+ installs (1.1M+ on Cafe Bazaar, 500K+ on Myket).",
       "highlights": [
         "Led Flutter development of financial and security-critical modules: wallet, Shetab transfers and bill payment",
         "Built authentication and device security: OTP, biometric login, session and device binding, encrypted storage",
@@ -213,6 +225,19 @@
         "GetX",
         "Provider",
         "Riverpod"
+      ]
+    },
+    {
+      "name": "Security and identity",
+      "keywords": [
+        "OTP and biometrics",
+        "End-to-end encryption",
+        "Android Keystore",
+        "iOS Keychain",
+        "WebCrypto",
+        "Certificates and PDF signing",
+        "Device and session binding",
+        "Face and video identity checks"
       ]
     },
     {

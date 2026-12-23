@@ -36,9 +36,9 @@
   <img src="docs/resume/logos/co_tourismbank.png" width="64" height="64" alt="Tourism Bank logo">
 </p>
 
-**ToBank SDUI is the next ToBank app, built as server-driven UI with an AI-agent workflow.** ToBank is the neobank and virtual branch of **Tourism Bank (Bank Gardeshgari)**, with **1.1M+ installs on Café Bazaar** alone. I work on it as a Senior Flutter Developer at **IPAAM Fintech (Gardesh Pay)**, Jul 2026 – present.
+**ToBank SDUI is the next ToBank app, built as server-driven UI with an AI-agent workflow.** ToBank is the neobank and virtual branch of **Tourism Bank (Bank Gardeshgari)**, with **1.6M+ installs** (1.1M+ on Café Bazaar, 500K+ on Myket). I work on it as a Senior Flutter Developer at **IPAAM Fintech (Gardesh Pay)**, Jul 2026 – present.
 
-In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so screens change without an app-store release. I build the screens and the AI-agent system that writes and reviews them.
+In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders, so Android, iOS and the web change together, without an app-store release. I build the screens, the AI-agent system that writes and reviews them, and features in the runtime itself.
 
 | **200+** | **580+** | **12 + 2** | **30** |
 |:---:|:---:|:---:|:---:|
@@ -47,15 +47,30 @@ In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders
 - **Server-driven UI:** 200+ screens written and maintained as JSON flows (STAC), rendered by a Flutter runtime
 - **Agent skills and subagents:** 12 skills; one subagent writes a page, a read-only one reviews it
 - **MCP servers** for project knowledge, the UI schema, backend OpenAPI contracts and a local STAC flow engine
-- **Validators and hooks** that lint every flow and hold risky steps (uploads, runtime changes, pushes) for human approval
-- **Eval harness** of 30 graded tasks to measure agent quality when rules or models change; **one shared rule file** for Claude Code, Codex, Gemini CLI, Cursor and Grok
+- **Machines check every page first:** a linter with 40+ rules, a headless render in the real Flutter runtime, and hooks that hold risky steps (uploads, runtime changes, pushes) for human approval
+- **Eval harness** of 30 real tasks and 8 graders to measure agent quality when rules or models change; **one shared rule file** for Claude Code, Codex, Gemini CLI, Cursor and Grok
 
-*Company project; the source is private.*
+### The engine under it: AppStudio Runtime
+
+One Flutter engine turns the JSON from the server into a complete banking app for Android, iOS and the web: **144 widgets and 52 actions**, state that binds to nested data, requests that are cached and paged, a first screen that opens without a network, signing keys that stay in the secure store of the device, and crash reports without personal data. It is a **team project**. My part since Oct 2026:
+
+- Built push notifications for Android, iOS and the PWA in one service, with Firebase
+- Made face-video identity checks reliable in the app and the browser, from permissions to camera and microphone errors
+- Fixed what people feel: a capped image cache, uploads that survive a token refresh, a real back button on the web
+
+*Company projects; the source is private.*
+
+### ToBank online
+
+- **ToBank:** [tobank.ir](https://tobank.ir/) · [Web app](https://pwa.tobank.ir/) · [LinkedIn](https://www.linkedin.com/company/tobank/) · [Telegram](https://t.me/tobank)
+- **App stores:** [Café Bazaar](https://cafebazaar.ir/app/com.gardeshpay.app) · [Myket](https://myket.ir/app/com.gardeshpay.app) · [all stores](#senior-flutter-developer---oct-2024---present)
+- **The bank and my company:** [Tourism Bank](https://www.tourismbank.ir/) ([LinkedIn](https://www.linkedin.com/company/tourism-bank/)) · [IPAAM](https://ipaam.ir/) ([LinkedIn](https://www.linkedin.com/company/gardeshpay/))
+- **Read about it:** [Tehran Times](https://www.tehrantimes.com/news/532998/TOBANK-Driving-Digital-Transformation-and-Smart-Banking-Innovation) · [Zoomit](https://www.zoomit.ir/tech-iran/413897-best-iranian-neobanks/)
 
 ## Apps I've Built
 
 <table>
-  <tr><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.gardeshpay.app"><img src="docs/resume/logos/app_tobank.png" width="56" height="56" alt="ToBank icon"></a><br><sub><b>ToBank</b><br>1.1M+ installs</sub></td><td align="center" width="12%"><a href="https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814"><img src="docs/resume/logos/app_homepalette.png" width="56" height="56" alt="Home Palette icon"></a><br><sub><b>Home Palette</b><br>AI decor app</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.hamkelasisoftware.app"><img src="docs/resume/logos/app_hamkelasi.png" width="56" height="56" alt="Hamkelasi icon"></a><br><sub><b>Hamkelasi</b><br>260K+ installs</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.taninevahy.android"><img src="docs/resume/logos/app_taninvahy.png" width="56" height="56" alt="Tanin Vahy icon"></a><br><sub><b>Tanin Vahy</b><br>100K+ installs</sub></td><td align="center" width="12%"><a href="https://abanvpn.com/iran/"><img src="docs/resume/logos/app_aban.png" width="56" height="56" alt="Aban VPN icon"></a><br><sub><b>Aban VPN</b><br>200K+ downloads</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/org.radargps.cargps"><img src="docs/resume/logos/app_radar.png" width="56" height="56" alt="Radar Tracker icon"></a><br><sub><b>Radar Tracker</b><br>15K+ installs</sub></td><td align="center" width="12%"><a href="https://github.com/dusk-net/dusk"><img src="docs/resume/logos/app_dusk.png" width="56" height="56" alt="Dusk VPN icon"></a><br><sub><b>Dusk VPN</b><br>5 platforms</sub></td><td align="center" width="12%"><a href="https://2lphin.com"><img src="docs/resume/logos/co_dolphin.png" width="56" height="56" alt="Dolphin Tracker icon"></a><br><sub><b>Dolphin Tracker</b><br>BLE fleet tracker</sub></td></tr>
+  <tr><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.gardeshpay.app"><img src="docs/resume/logos/app_tobank.png" width="56" height="56" alt="ToBank icon"></a><br><sub><b>ToBank</b><br>1.6M+ installs</sub></td><td align="center" width="12%"><a href="https://apps.apple.com/app/home-palette-ai-decor-design/id6756274814"><img src="docs/resume/logos/app_homepalette.png" width="56" height="56" alt="Home Palette icon"></a><br><sub><b>Home Palette</b><br>AI decor app</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.hamkelasisoftware.app"><img src="docs/resume/logos/app_hamkelasi.png" width="56" height="56" alt="Hamkelasi icon"></a><br><sub><b>Hamkelasi</b><br>260K+ installs</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/com.taninevahy.android"><img src="docs/resume/logos/app_taninvahy.png" width="56" height="56" alt="Tanin Vahy icon"></a><br><sub><b>Tanin Vahy</b><br>100K+ installs</sub></td><td align="center" width="12%"><a href="https://abanvpn.com/iran/"><img src="docs/resume/logos/app_aban.png" width="56" height="56" alt="Aban VPN icon"></a><br><sub><b>Aban VPN</b><br>200K+ downloads</sub></td><td align="center" width="12%"><a href="https://cafebazaar.ir/app/org.radargps.cargps"><img src="docs/resume/logos/app_radar.png" width="56" height="56" alt="Radar Tracker icon"></a><br><sub><b>Radar Tracker</b><br>15K+ installs</sub></td><td align="center" width="12%"><a href="https://github.com/dusk-net/dusk"><img src="docs/resume/logos/app_dusk.png" width="56" height="56" alt="Dusk VPN icon"></a><br><sub><b>Dusk VPN</b><br>5 platforms</sub></td><td align="center" width="12%"><a href="https://2lphin.com"><img src="docs/resume/logos/co_dolphin.png" width="56" height="56" alt="Dolphin Tracker icon"></a><br><sub><b>Dolphin Tracker</b><br>BLE fleet tracker</sub></td></tr>
 </table>
 
 **Companies and clients:**
@@ -66,7 +81,7 @@ In ToBank SDUI every screen is a JSON flow (STAC) that a Flutter runtime renders
 
 ## About Me
 
-I'm a senior Flutter developer. I've shipped ToBank, the neobank of Tourism Bank (Bank Gardeshgari) with 1.1M+ installs on Café Bazaar, a school super-app with 260K+ installs and an AI interior-design app that I built on my own. Right now I build ToBank SDUI, the server-driven next version of ToBank. Most of my daily engineering now runs through AI coding agents (Claude Code, Codex, Gemini, Cursor), and I build the tooling that makes them reliable on real codebases: MCP servers, agent skills, validators and evals.
+I'm a senior Flutter developer. I've shipped ToBank, the neobank of Tourism Bank (Bank Gardeshgari) with 1.6M+ installs, a school super-app with 260K+ installs and an AI interior-design app that I built on my own. Right now I build ToBank SDUI, the server-driven next version of ToBank, on AppStudio Runtime, our Flutter engine. Most of my daily engineering now runs through AI coding agents (Claude Code, Codex, Gemini, Cursor), and I build the tooling that makes them reliable on real codebases: MCP servers, agent skills, validators and evals.
 
 - **Location:** Tehran, Iran · working remotely
 - **Languages:** Persian (native), English (fluent)
@@ -79,7 +94,7 @@ I'm a senior Flutter developer. I've shipped ToBank, the neobank of Tourism Bank
 - **MVPs from scratch:** iOS, Android and Web from one Flutter codebase, all the way through App Store and Google Play review
 - **AI features in your app:** image generation, LLM-powered features, in-app purchases and subscriptions
 - **AI-agent setup for your team:** MCP servers, agent rules and skills, validators and evals, so agents can work safely on your codebase
-- **Flutter rescue and refactor:** Clean Architecture, BLoC, automated tests, CI/CD with Fastlane
+- **Flutter rescue and refactor:** server-driven UI, Clean Architecture, BLoC, automated tests, CI/CD with Fastlane
 - **Bluetooth / IoT companion apps:** BLE, real-time tracking, firmware updates
 
 ## AI Engineering
@@ -90,7 +105,7 @@ The AI-agent system behind ToBank SDUI is described in [Current Focus: ToBank SD
 
 | Project | What it does |
 |---|---|
-| [LogSpy](https://pub.dev/packages/logspy) | My Flutter package on pub.dev for remote debugging: console, errors, network calls, screens and storage from any device, live in your browser. Comes with a CLI and an MCP server for AI agents. [Live demo](https://alisinaee.github.io/logspy/) · [Source](https://github.com/alisinaee/logspy) |
+| [LogSpy](https://pub.dev/packages/logspy) | My Flutter package on pub.dev for remote debugging: console, errors, network calls, screens and storage from any device, live in your browser. Comes with a CLI and an MCP server for AI agents. [Live demo](https://alisinaee.github.io/logspy/) · [Source](https://github.com/alisinaee/logspy)<br>[![LogSpy downloads per month](https://img.shields.io/pub/dm/logspy?label=downloads&color=0175C2)](https://pub.dev/packages/logspy/score) [![LogSpy pub points](https://img.shields.io/pub/points/logspy?color=0175C2)](https://pub.dev/packages/logspy/score) |
 | [Codex Account Manager](https://github.com/alisinaee/Codex-Account-Manager) | Desktop app for OpenAI Codex accounts: local-first profile switching, usage tracking, notifications, auto-switch (macOS, Windows, Linux) |
 | [Helm](https://github.com/alisinaee/helm) | Live dashboard and job tracker for projects built with Claude Code. People use the GUI; AI agents use the same data through a `--json` CLI |
 | [Windows Manager](https://github.com/alisinaee/windows-manager) | macOS menu bar app that saves and restores window layouts, with a `wm` CLI for scripts and AI agents (Swift) |
@@ -195,6 +210,8 @@ The AI-agent system behind ToBank SDUI is described in [Current Focus: ToBank SD
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP_Servers-1F2937?style=for-the-badge)
 ![Agent Skills](https://img.shields.io/badge/Agent_Skills_%26_Evals-1F2937?style=for-the-badge)
+
+**Security & Identity:** OTP and biometrics · end-to-end encryption · Android Keystore · iOS Keychain · WebCrypto · certificates and PDF signing · device and session binding · device integrity checks · secure storage · face and video identity checks
 
 ## Architecture & Design Principles
 
@@ -302,7 +319,7 @@ Home Palette is an AI-powered interior design and home decoration application th
 ### Senior Flutter Developer - Oct 2024 - Present
 **IPAAM Fintech (Gardesh Pay) · ToBank, the neobank of Tourism Bank (Bank Gardeshgari)** | Tehran, Iran
 
-**Project:** ToBank, the neobank and virtual branch of Tourism Bank (1.1M+ installs on Café Bazaar)
+**Project:** ToBank, the neobank and virtual branch of Tourism Bank (1.6M+ installs: 1.1M+ on Café Bazaar, 500K+ on Myket)
 
 **Project Summary:**
 ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari), launched in 2021 to deliver reliable, high-security financial services fully online. The platform provides secure card-to-card transfers (Shetab network), bill payment, mobile top-up, internet packages, vehicle fines payment, charity donations, travel insurance, and advanced digital wallet features. With a focus on performance, security, and privacy, ToBank ensures compliance with banking standards and provides a seamless multi-platform experience on Android, iOS, and Web.
@@ -317,8 +334,13 @@ ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari), lau
 - Conducted regular code reviews and system audits for compliance and security best practices
 
 **ToBank SDUI, the next ToBank app (Jul 2026 – present):**
-- Building the next ToBank app as server-driven UI: 200+ screens defined as JSON flows (STAC) and rendered by a Flutter runtime
+- Building the next ToBank app as server-driven UI: 200+ screens, from sign-in and identity checks to cards, loans and promissory notes, defined as JSON flows (STAC) and rendered by a Flutter runtime
 - Designed the AI-agent workflow used to build and review those screens: agent skills, author and reviewer subagents, MCP servers, validators, approval hooks and evals (see [Current Focus: ToBank SDUI](#current-focus-tobank-sdui))
+
+**AppStudio Runtime, the Flutter engine of the next ToBank app (team project, Oct 2026 – present):**
+- Built push notifications for Android, iOS and the PWA in one service, with Firebase
+- Made face-video identity checks reliable in the app and the browser, from permissions to camera and microphone errors
+- Fixed what people feel: a capped image cache, uploads that survive a token refresh, a real back button on the web
 
 **Architecture & Tools:**
 - **Architecture:** Clean Architecture, Modular Monorepo (Melos)
@@ -341,18 +363,20 @@ ToBank is the neobank and virtual branch of Tourism Bank (Bank Gardeshgari), lau
 - [Café Bazaar](https://cafebazaar.ir/app/com.gardeshpay.app)
 - [Myket](https://myket.ir/app/com.gardeshpay.app)
 - [Sibirani](https://sibirani.com/apps/tobank/)
-- [SibApp](https://sibapp.com/stories/TobankStory)
-- [Sibche](http://sibche.com/app/tobank/)
+- [SibApp](https://sibapp.com/applications/tobank)
+- [Sibche](https://sibche.com/applications/gardesh-pay-1)
 - [SibBazar](https://sibbazar.com/apps/%D8%AA%D9%88%D8%A8%D8%A7%D9%86%DA%A9-TOBANK/)
-- [Anardoni](https://anardoni.com/blog/introducing-tobank-application/)
+- [Anardoni](https://anardoni.com/ios/app/yF0s1kwml)
 - [iTips App Store](https://appstore.itips.ir/App/com.ipaam.tobank/644)
 - [Apple Apps](https://app.appleapps.ir/id/917844/)
 - [App-Star](https://app-star.store/app.php?id=tobank&source=home)
+- [iApps](https://iapps.ir/app/%D8%AA%D9%88%D8%A8%D8%A7%D9%86%DA%A9-tobank/544488975)
 - [Official Website](https://tobank.ir/)
+- [Web app](https://pwa.tobank.ir/)
 
 **Key Achievements:**
 - Boosted overall platform security by implementing encrypted storage, device/session binding, anti-fraud logic, and E2E validation for high-value transactions
-- Delivered comprehensive, regulatory-compliant financial services modules, now with 1.1M+ installs on Café Bazaar alone
+- Delivered comprehensive, regulatory-compliant financial services modules, now with 1.6M+ installs
 - Automated deep test coverage for all financial and security flows, drastically reducing incidents and regressions
 - Orchestrated seamless, timely multi-platform launches across all app stores
 
@@ -663,7 +687,8 @@ Attending My kargozar project, which is an application with more than 10,000 act
 - **End-to-End Delivery:** Managed full product lifecycle from development through App Store and Google Play publication
 
 ### Banking & Financial Services
-- **ToBank Innovation:** Led Flutter development of ToBank, the neobank of Tourism Bank (1.1M+ installs on Café Bazaar), with secure financial services
+- **ToBank Innovation:** Led Flutter development of ToBank, the neobank of Tourism Bank (1.6M+ installs), with secure financial services
+- **Server-driven banking:** A bank app as data: 200+ screens that change on Android, iOS and the web without a store release, on a Flutter engine with 144 widgets and 52 actions
 - **Security Excellence:** Implemented enterprise-grade security with encrypted storage, device/session binding, anti-fraud logic, and E2E validation for high-value transactions
 - **Regulatory Compliance:** Delivered comprehensive, regulatory-compliant financial services modules with automated test coverage for all financial and security flows
 
@@ -698,7 +723,7 @@ Attending My kargozar project, which is an application with more than 10,000 act
 
 ## Right Now
 
-- **Server-driven UI + AI agents:** ToBank SDUI, the next ToBank app
+- **Server-driven UI + AI agents:** ToBank SDUI, the next ToBank app, on AppStudio Runtime, our Flutter engine
 - **AI-powered apps:** Home Palette: AI Decor & Design
 - **Flutter package:** [LogSpy](https://pub.dev/packages/logspy), remote debugging from any device
 - **Open-source agent tooling:** Codex Account Manager, Helm, Windows Manager
